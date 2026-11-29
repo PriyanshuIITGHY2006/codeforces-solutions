@@ -6,7 +6,7 @@
 
 **Rating:** Unrated
 
-**Tags:** `binary search`, `bitmasks`, `math`
+**Tags:** `binary search`, `bitmasks`, `greedy`, `math`
 
 **Language:** C++23 (GCC 14-64, msys2)
 

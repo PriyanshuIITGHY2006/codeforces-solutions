@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 714
+**Total Problems:** 716
 
-**With Source Code:** 467 / 714
+**With Source Code:** 467 / 716
 
 
 ## Problems
@@ -15,12 +15,13 @@
 |---|---------|--------|------|------|------|
 | 2277C | [Edge Addeleting](problems/Unrated/2277C-Edge-Addeleting) | ? | `dfs and similar`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/2277/problem/C) |
 | 2278E | [Swap and Negate](problems/Unrated/2278E-Swap-and-Negate) | ? | `constructive algorithms`, `greedy` | Yes | [CF](https://codeforces.com/contest/2278/problem/E) |
+| 2280C | [Reverse and Double](problems/Unrated/2280C-Reverse-and-Double) | ? | `binary search`, `greedy` | - | [CF](https://codeforces.com/contest/2280/problem/C) |
 | 2280B | [Secret String Patterns](problems/Unrated/2280B-Secret-String-Patterns) | ? | `interactive` | - | [CF](https://codeforces.com/contest/2280/problem/B) |
 | 2283E | [Partition of a Binary String](problems/Unrated/2283E-Partition-of-a-Binary-String) | ? | `combinatorics`, `dp` | Yes | [CF](https://codeforces.com/contest/2283/problem/E) |
 | 2283D | [Black, Gray and White](problems/Unrated/2283D-Black-Gray-and-White) | ? | `brute force`, `constructive algorithms`, `dfs and similar`, `trees` | Yes | [CF](https://codeforces.com/contest/2283/problem/D) |
 | 2283C | [Big XOR](problems/Unrated/2283C-Big-XOR) | ? | `bitmasks`, `constructive algorithms` | Yes | [CF](https://codeforces.com/contest/2283/problem/C) |
 | 2289C | [Problem from Ust-Katav](problems/Unrated/2289C-Problem-from-Ust-Katav) | ? | `binary search`, `data structures` | Yes | [CF](https://codeforces.com/contest/2289/problem/C) |
-| 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `math` | - | [CF](https://codeforces.com/contest/2292/problem/E) |
+| 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
 | 105584D | [A Bug That's Not a Pill Bug](problems/Unrated/105584D-A-Bug-Thats-Not-a-Pill-Bug) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/D) |
@@ -456,6 +457,7 @@
 | 1915F | [Greetings](problems/1500/1915F-Greetings) | 1500 | `data structures`, `divide and conquer`, `sortings` | Yes | [CF](https://codeforces.com/contest/1915/problem/F) |
 | 1933E | [Turtle vs. Rabbit Race: Optimal Trainings](problems/1500/1933E-Turtle-vs.-Rabbit-Race-Optimal-Trainings) | 1500 | `binary search`, `implementation`, `math`, `ternary search` | Yes | [CF](https://codeforces.com/contest/1933/problem/E) |
 | 1950E | [Nearly Shortest Repeating Substring](problems/1500/1950E-Nearly-Shortest-Repeating-Substring) | 1500 | `brute force`, `implementation`, `number theory`, `strings` | Yes | [CF](https://codeforces.com/contest/1950/problem/E) |
+| 1997D | [Maximize the Root](problems/1500/1997D-Maximize-the-Root) | 1500 | `binary search`, `dfs and similar`, `dp`, `greedy`, `trees` | - | [CF](https://codeforces.com/contest/1997/problem/D) |
 | 1999F | [Expected Median](problems/1500/1999F-Expected-Median) | 1500 | `combinatorics`, `math` | Yes | [CF](https://codeforces.com/contest/1999/problem/F) |
 | 2007C | [Dora and C++](problems/1500/2007C-Dora-and-C) | 1500 | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2007/problem/C) |
 | 2027C | [Add Zeros](problems/1500/2027C-Add-Zeros) | 1500 | `brute force`, `data structures`, `dfs and similar`, `dp`, `graphs`, `greedy` | Yes | [CF](https://codeforces.com/contest/2027/problem/C) |
@@ -732,19 +734,19 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 295 |
+| `greedy` | 298 |
 | `math` | 247 |
 | `implementation` | 158 |
-| `dp` | 150 |
+| `dp` | 151 |
 | `brute force` | 128 |
 | `constructive algorithms` | 121 |
-| `binary search` | 99 |
+| `binary search` | 101 |
 | `data structures` | 98 |
 | `sortings` | 91 |
 | `number theory` | 76 |
-| `dfs and similar` | 74 |
+| `dfs and similar` | 75 |
 | `two pointers` | 63 |
-| `trees` | 55 |
+| `trees` | 56 |
 | `graphs` | 54 |
 | `combinatorics` | 53 |
 | `strings` | 44 |
@@ -778,7 +780,7 @@
 | 1200 | 63 |
 | 1300 | 46 |
 | 1400 | 51 |
-| 1500 | 72 |
+| 1500 | 73 |
 | 1600 | 60 |
 | 1700 | 56 |
 | 1800 | 39 |
@@ -790,4 +792,4 @@
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 12 |
-| Unrated | 73 |
+| Unrated | 74 |
