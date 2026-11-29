@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 716
+**Total Problems:** 718
 
-**With Source Code:** 467 / 716
+**With Source Code:** 467 / 718
 
 
 ## Problems
@@ -20,6 +20,7 @@
 | 2283E | [Partition of a Binary String](problems/Unrated/2283E-Partition-of-a-Binary-String) | ? | `combinatorics`, `dp` | Yes | [CF](https://codeforces.com/contest/2283/problem/E) |
 | 2283D | [Black, Gray and White](problems/Unrated/2283D-Black-Gray-and-White) | ? | `brute force`, `constructive algorithms`, `dfs and similar`, `trees` | Yes | [CF](https://codeforces.com/contest/2283/problem/D) |
 | 2283C | [Big XOR](problems/Unrated/2283C-Big-XOR) | ? | `bitmasks`, `constructive algorithms` | Yes | [CF](https://codeforces.com/contest/2283/problem/C) |
+| 2285C | [Max Substitution](problems/Unrated/2285C-Max-Substitution) | ? | `combinatorics`, `data structures`, `math`, `sortings`, `two pointers` | - | [CF](https://codeforces.com/contest/2285/problem/C) |
 | 2289C | [Problem from Ust-Katav](problems/Unrated/2289C-Problem-from-Ust-Katav) | ? | `binary search`, `data structures` | Yes | [CF](https://codeforces.com/contest/2289/problem/C) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
@@ -590,6 +591,7 @@
 | 2132E | [Arithmetics Competition](problems/1700/2132E-Arithmetics-Competition) | 1700 | `binary search`, `data structures`, `greedy`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2132/problem/E) |
 | 2147D | [Game on Array](problems/1700/2147D-Game-on-Array) | 1700 | `games`, `greedy` | Yes | [CF](https://codeforces.com/contest/2147/problem/D) |
 | 2185F | [BattleCows](problems/1700/2185F-BattleCows) | 1700 | `data structures`, `divide and conquer`, `implementation` | - | [CF](https://codeforces.com/contest/2185/problem/F) |
+| 2201A2 | [Lost Civilization (Hard Version)](problems/1700/2201A2-Lost-Civilization-Hard-Version) | 1700 | `data structures`, `dp` | - | [CF](https://codeforces.com/contest/2201/problem/A2) |
 | 2202D | [Recollect Numbers](problems/1700/2202D-Recollect-Numbers) | 1700 | `constructive algorithms`, `implementation` | Yes | [CF](https://codeforces.com/contest/2202/problem/D) |
 | 2203D | [Divisibility Game](problems/1700/2203D-Divisibility-Game) | 1700 | `brute force`, `games`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2203/problem/D) |
 | 2215A | [Interval Mod](problems/1700/2215A-Interval-Mod) | 1700 | `constructive algorithms`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2215/problem/A) |
@@ -735,20 +737,20 @@
 | Tag | Count |
 |-----|-------|
 | `greedy` | 298 |
-| `math` | 247 |
+| `math` | 248 |
 | `implementation` | 158 |
-| `dp` | 151 |
+| `dp` | 152 |
 | `brute force` | 128 |
 | `constructive algorithms` | 121 |
 | `binary search` | 101 |
-| `data structures` | 98 |
-| `sortings` | 91 |
+| `data structures` | 100 |
+| `sortings` | 92 |
 | `number theory` | 76 |
 | `dfs and similar` | 75 |
-| `two pointers` | 63 |
+| `two pointers` | 64 |
 | `trees` | 56 |
+| `combinatorics` | 54 |
 | `graphs` | 54 |
-| `combinatorics` | 53 |
 | `strings` | 44 |
 | `bitmasks` | 41 |
 | `games` | 22 |
@@ -782,7 +784,7 @@
 | 1400 | 51 |
 | 1500 | 73 |
 | 1600 | 60 |
-| 1700 | 56 |
+| 1700 | 57 |
 | 1800 | 39 |
 | 1900 | 51 |
 | 2000 | 13 |
@@ -792,4 +794,4 @@
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 12 |
-| Unrated | 74 |
+| Unrated | 75 |
