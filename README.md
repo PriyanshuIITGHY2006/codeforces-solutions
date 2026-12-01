@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 721
+**Total Problems:** 722
 
-**With Source Code:** 467 / 721
+**With Source Code:** 467 / 722
 
 
 ## Problems
@@ -726,6 +726,7 @@
 | 2173E | [Shiro's Mirror Duel](problems/2200/2173E-Shiros-Mirror-Duel) | 2200 | `constructive algorithms`, `greedy`, `interactive`, `probabilities`, `sortings` | - | [CF](https://codeforces.com/contest/2173/problem/E) |
 | 960E | [Alternating Tree](problems/2300/960E-Alternating-Tree) | 2300 | `combinatorics`, `dfs and similar`, `divide and conquer`, `dp`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/960/problem/E) |
 | 1096F | [Inversion Expectation](problems/2300/1096F-Inversion-Expectation) | 2300 | `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1096/problem/F) |
+| 1929F | [Sasha and the Wedding Binary Search Tree](problems/2300/1929F-Sasha-and-the-Wedding-Binary-Search-Tree) | 2300 | `brute force`, `combinatorics`, `data structures`, `dfs and similar`, `math`, `trees` | - | [CF](https://codeforces.com/contest/1929/problem/F) |
 | 1983E | [I Love Balls](problems/2300/1983E-I-Love-Balls) | 2300 | `combinatorics`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1983/problem/E) |
 | 2028E | [Alice's Adventures in the Rabbit Hole](problems/2300/2028E-Alices-Adventures-in-the-Rabbit-Hole) | 2300 | `combinatorics`, `dfs and similar`, `dp`, `games`, `greedy`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/2028/problem/E) |
 | 2134E | [Power Boxes](problems/2300/2134E-Power-Boxes) | 2300 | `constructive algorithms`, `dp`, `implementation`, `interactive` | Yes | [CF](https://codeforces.com/contest/2134/problem/E) |
@@ -740,19 +741,19 @@
 | Tag | Count |
 |-----|-------|
 | `greedy` | 299 |
-| `math` | 250 |
+| `math` | 251 |
 | `implementation` | 158 |
 | `dp` | 152 |
-| `brute force` | 129 |
+| `brute force` | 130 |
 | `constructive algorithms` | 121 |
+| `data structures` | 102 |
 | `binary search` | 102 |
-| `data structures` | 101 |
 | `sortings` | 92 |
 | `number theory` | 77 |
-| `dfs and similar` | 75 |
+| `dfs and similar` | 76 |
 | `two pointers` | 65 |
-| `trees` | 56 |
-| `combinatorics` | 55 |
+| `trees` | 57 |
+| `combinatorics` | 56 |
 | `graphs` | 54 |
 | `strings` | 44 |
 | `bitmasks` | 41 |
@@ -793,7 +794,7 @@
 | 2000 | 13 |
 | 2100 | 13 |
 | 2200 | 1 |
-| 2300 | 6 |
+| 2300 | 7 |
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 12 |
