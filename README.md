@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 729
+**Total Problems:** 733
 
-**With Source Code:** 467 / 729
+**With Source Code:** 467 / 733
 
 
 ## Problems
@@ -22,6 +22,8 @@
 | 2283C | [Big XOR](problems/Unrated/2283C-Big-XOR) | ? | `bitmasks`, `constructive algorithms` | Yes | [CF](https://codeforces.com/contest/2283/problem/C) |
 | 2285D | [Reverse Partition](problems/Unrated/2285D-Reverse-Partition) | ? | `binary search`, `combinatorics`, `data structures`, `math` | - | [CF](https://codeforces.com/contest/2285/problem/D) |
 | 2285C | [Max Substitution](problems/Unrated/2285C-Max-Substitution) | ? | `combinatorics`, `data structures`, `math`, `sortings`, `two pointers` | - | [CF](https://codeforces.com/contest/2285/problem/C) |
+| 2288D | [Satori Komeiji and the Metro](problems/Unrated/2288D-Satori-Komeiji-and-the-Metro) | ? | `binary search`, `greedy` | - | [CF](https://codeforces.com/contest/2288/problem/D) |
+| 2288C | [Reimu Hakurei and the Youkai](problems/Unrated/2288C-Reimu-Hakurei-and-the-Youkai) | ? | `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/2288/problem/C) |
 | 2289C | [Problem from Ust-Katav](problems/Unrated/2289C-Problem-from-Ust-Katav) | ? | `binary search`, `data structures` | Yes | [CF](https://codeforces.com/contest/2289/problem/C) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
@@ -730,6 +732,8 @@
 | 2257E | [Busy Beaver](problems/2100/2257E-Busy-Beaver) | 2100 | `brute force`, `data structures`, `divide and conquer`, `dp`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2257/problem/E) |
 | 737719B | [Party All Night](problems/2100/737719B-Party-All-Night) | 2100 |  | - | [CF](https://codeforces.com/contest/737719/problem/B) |
 | 737719D | [The Monk and the Prayer Stones](problems/2100/737719D-The-Monk-and-the-Prayer-Stones) | 2100 |  | - | [CF](https://codeforces.com/contest/737719/problem/D) |
+| 1156E | [Special Segments of Permutation](problems/2200/1156E-Special-Segments-of-Permutation) | 2200 | `data structures`, `divide and conquer`, `dsu`, `two pointers` | - | [CF](https://codeforces.com/contest/1156/problem/E) |
+| 1156D | [0-1-Tree](problems/2200/1156D-0-1-Tree) | 2200 | `dfs and similar`, `divide and conquer`, `dp`, `dsu`, `trees` | - | [CF](https://codeforces.com/contest/1156/problem/D) |
 | 2173E | [Shiro's Mirror Duel](problems/2200/2173E-Shiros-Mirror-Duel) | 2200 | `constructive algorithms`, `greedy`, `interactive`, `probabilities`, `sortings` | - | [CF](https://codeforces.com/contest/2173/problem/E) |
 | 960E | [Alternating Tree](problems/2300/960E-Alternating-Tree) | 2300 | `combinatorics`, `dfs and similar`, `divide and conquer`, `dp`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/960/problem/E) |
 | 1096F | [Inversion Expectation](problems/2300/1096F-Inversion-Expectation) | 2300 | `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1096/problem/F) |
@@ -747,28 +751,28 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 299 |
+| `greedy` | 301 |
 | `math` | 252 |
 | `implementation` | 159 |
-| `dp` | 152 |
+| `dp` | 153 |
 | `brute force` | 131 |
 | `constructive algorithms` | 121 |
-| `data structures` | 103 |
-| `binary search` | 102 |
-| `sortings` | 92 |
+| `data structures` | 104 |
+| `binary search` | 103 |
+| `sortings` | 93 |
 | `number theory` | 78 |
-| `dfs and similar` | 76 |
-| `two pointers` | 65 |
-| `trees` | 57 |
+| `dfs and similar` | 77 |
+| `two pointers` | 66 |
+| `trees` | 58 |
 | `combinatorics` | 56 |
 | `graphs` | 54 |
 | `strings` | 44 |
 | `bitmasks` | 41 |
 | `games` | 22 |
 | `probabilities` | 22 |
-| `dsu` | 19 |
+| `dsu` | 21 |
 | `shortest paths` | 16 |
-| `divide and conquer` | 12 |
+| `divide and conquer` | 14 |
 | `geometry` | 11 |
 | `interactive` | 10 |
 | `hashing` | 7 |
@@ -800,9 +804,9 @@
 | 1900 | 51 |
 | 2000 | 13 |
 | 2100 | 15 |
-| 2200 | 1 |
+| 2200 | 3 |
 | 2300 | 7 |
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 12 |
-| Unrated | 78 |
+| Unrated | 80 |
