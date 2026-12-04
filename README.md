@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 736
+**Total Problems:** 741
 
-**With Source Code:** 488 / 736
+**With Source Code:** 488 / 741
 
 
 ## Problems
@@ -533,6 +533,7 @@
 | 2051E | [Best Price](problems/1600/2051E-Best-Price) | 1600 | `binary search`, `brute force`, `data structures`, `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2051/problem/E) |
 | 2061D | [Kevin and Numbers](problems/1600/2061D-Kevin-and-Numbers) | 1600 | `bitmasks`, `data structures` | Yes | [CF](https://codeforces.com/contest/2061/problem/D) |
 | 2065E | [Skibidus and Rizz](problems/1600/2065E-Skibidus-and-Rizz) | 1600 | `constructive algorithms`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2065/problem/E) |
+| 2085C | [Serval and The Formula](problems/1600/2085C-Serval-and-The-Formula) | 1600 | `bitmasks`, `constructive algorithms`, `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2085/problem/C) |
 | 2103C | [Median Splits](problems/1600/2103C-Median-Splits) | 1600 | `binary search`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2103/problem/C) |
 | 2128D | [Sum of LDS](problems/1600/2128D-Sum-of-LDS) | 1600 | `brute force`, `combinatorics`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2128/problem/D) |
 | 2130D | [Stay or Mirror](problems/1600/2130D-Stay-or-Mirror) | 1600 | `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2130/problem/D) |
@@ -595,11 +596,15 @@
 | 2071C | [Trapmigiano Reggiano](problems/1700/2071C-Trapmigiano-Reggiano) | 1700 | `constructive algorithms`, `data structures`, `dfs and similar`, `dp`, `greedy`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/2071/problem/C) |
 | 2086D | [Even String](problems/1700/2086D-Even-String) | 1700 | `brute force`, `combinatorics`, `dp`, `math`, `strings` | Yes | [CF](https://codeforces.com/contest/2086/problem/D) |
 | 2089A | [Simple Permutation](problems/1700/2089A-Simple-Permutation) | 1700 | `constructive algorithms`, `number theory` | Yes | [CF](https://codeforces.com/contest/2089/problem/A) |
+| 2096C | [Wonderful City](problems/1700/2096C-Wonderful-City) | 1700 | `dp`, `implementation` | - | [CF](https://codeforces.com/contest/2096/problem/C) |
 | 2104E | [Unpleasant Strings](problems/1700/2104E-Unpleasant-Strings) | 1700 | `binary search`, `dp`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2104/problem/E) |
+| 2110D | [Fewer Batteries](problems/1700/2110D-Fewer-Batteries) | 1700 | `binary search`, `dfs and similar`, `dp`, `graphs`, `greedy`, `hashing` | - | [CF](https://codeforces.com/contest/2110/problem/D) |
+| 2118D1 | [Red Light, Green Light (Easy version)](problems/1700/2118D1-Red-Light-Green-Light-Easy-version) | 1700 | `brute force`, `dfs and similar`, `dp`, `graphs`, `implementation`, `number theory` | - | [CF](https://codeforces.com/contest/2118/problem/D1) |
 | 2122C | [Manhattan Pairs](problems/1700/2122C-Manhattan-Pairs) | 1700 | `constructive algorithms`, `geometry`, `greedy`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2122/problem/C) |
 | 2123F | [Minimize Fixed Points](problems/1700/2123F-Minimize-Fixed-Points) | 1700 | `constructive algorithms`, `number theory` | Yes | [CF](https://codeforces.com/contest/2123/problem/F) |
 | 2132E | [Arithmetics Competition](problems/1700/2132E-Arithmetics-Competition) | 1700 | `binary search`, `data structures`, `greedy`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2132/problem/E) |
 | 2147D | [Game on Array](problems/1700/2147D-Game-on-Array) | 1700 | `games`, `greedy` | Yes | [CF](https://codeforces.com/contest/2147/problem/D) |
+| 2161B | [Make Connected](problems/1700/2161B-Make-Connected) | 1700 | `brute force`, `implementation` | - | [CF](https://codeforces.com/contest/2161/problem/B) |
 | 2185F | [BattleCows](problems/1700/2185F-BattleCows) | 1700 | `data structures`, `divide and conquer`, `implementation` | - | [CF](https://codeforces.com/contest/2185/problem/F) |
 | 2201A2 | [Lost Civilization (Hard Version)](problems/1700/2201A2-Lost-Civilization-Hard-Version) | 1700 | `data structures`, `dp` | Yes | [CF](https://codeforces.com/contest/2201/problem/A2) |
 | 2202D | [Recollect Numbers](problems/1700/2202D-Recollect-Numbers) | 1700 | `constructive algorithms`, `implementation` | Yes | [CF](https://codeforces.com/contest/2202/problem/D) |
@@ -754,23 +759,23 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 302 |
+| `greedy` | 304 |
 | `math` | 253 |
-| `implementation` | 159 |
-| `dp` | 154 |
-| `brute force` | 131 |
-| `constructive algorithms` | 122 |
+| `implementation` | 162 |
+| `dp` | 158 |
+| `brute force` | 133 |
+| `constructive algorithms` | 123 |
+| `binary search` | 105 |
 | `data structures` | 105 |
-| `binary search` | 104 |
 | `sortings` | 94 |
-| `dfs and similar` | 79 |
-| `number theory` | 78 |
+| `dfs and similar` | 81 |
+| `number theory` | 79 |
 | `two pointers` | 66 |
 | `trees` | 59 |
-| `graphs` | 56 |
+| `graphs` | 58 |
 | `combinatorics` | 56 |
 | `strings` | 44 |
-| `bitmasks` | 41 |
+| `bitmasks` | 42 |
 | `dsu` | 22 |
 | `games` | 22 |
 | `probabilities` | 22 |
@@ -778,7 +783,7 @@
 | `divide and conquer` | 14 |
 | `geometry` | 11 |
 | `interactive` | 10 |
-| `hashing` | 7 |
+| `hashing` | 8 |
 | `ternary search` | 6 |
 | `matrices` | 4 |
 | `schedules` | 3 |
@@ -801,8 +806,8 @@
 | 1300 | 46 |
 | 1400 | 51 |
 | 1500 | 74 |
-| 1600 | 61 |
-| 1700 | 58 |
+| 1600 | 62 |
+| 1700 | 62 |
 | 1800 | 40 |
 | 1900 | 51 |
 | 2000 | 14 |
