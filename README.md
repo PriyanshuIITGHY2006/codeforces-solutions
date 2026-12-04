@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 734
+**Total Problems:** 736
 
-**With Source Code:** 488 / 734
+**With Source Code:** 488 / 736
 
 
 ## Problems
@@ -25,6 +25,7 @@
 | 2288D | [Satori Komeiji and the Metro](problems/Unrated/2288D-Satori-Komeiji-and-the-Metro) | ? | `binary search`, `greedy` | Yes | [CF](https://codeforces.com/contest/2288/problem/D) |
 | 2288C | [Reimu Hakurei and the Youkai](problems/Unrated/2288C-Reimu-Hakurei-and-the-Youkai) | ? | `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2288/problem/C) |
 | 2289C | [Problem from Ust-Katav](problems/Unrated/2289C-Problem-from-Ust-Katav) | ? | `binary search`, `data structures` | Yes | [CF](https://codeforces.com/contest/2289/problem/C) |
+| 2292F | [Pink-Black](problems/Unrated/2292F-Pink-Black) | ? | `constructive algorithms`, `dfs and similar`, `dsu`, `graphs` | - | [CF](https://codeforces.com/contest/2292/problem/F) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
@@ -626,6 +627,7 @@
 | 1675F | [Vlad and Unfinished Business](problems/1800/1675F-Vlad-and-Unfinished-Business) | 1800 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1675/problem/F) |
 | 1709C | [Recover an RBS](problems/1800/1709C-Recover-an-RBS) | 1800 | `constructive algorithms`, `greedy`, `implementation`, `strings` | Yes | [CF](https://codeforces.com/contest/1709/problem/C) |
 | 1729E | [Guess the Cycle Size](problems/1800/1729E-Guess-the-Cycle-Size) | 1800 | `interactive`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1729/problem/E) |
+| 1805D | [A Wide, Wide Graph](problems/1800/1805D-A-Wide-Wide-Graph) | 1800 | `dfs and similar`, `dp`, `graphs`, `greedy`, `trees` | - | [CF](https://codeforces.com/contest/1805/problem/D) |
 | 1824B1 | [LuoTianyi and the Floating Islands (Easy Version)](problems/1800/1824B1-LuoTianyi-and-the-Floating-Islands-Easy-Version) | 1800 | `combinatorics`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/1824/problem/B1) |
 | 1922E | [Increasing Subsequences](problems/1800/1922E-Increasing-Subsequences) | 1800 | `bitmasks`, `constructive algorithms`, `divide and conquer`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/1922/problem/E) |
 | 1974E | [Money Buys Happiness](problems/1800/1974E-Money-Buys-Happiness) | 1800 | `dp` | Yes | [CF](https://codeforces.com/contest/1974/problem/E) |
@@ -752,26 +754,26 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 301 |
+| `greedy` | 302 |
 | `math` | 253 |
 | `implementation` | 159 |
-| `dp` | 153 |
+| `dp` | 154 |
 | `brute force` | 131 |
-| `constructive algorithms` | 121 |
+| `constructive algorithms` | 122 |
 | `data structures` | 105 |
 | `binary search` | 104 |
 | `sortings` | 94 |
+| `dfs and similar` | 79 |
 | `number theory` | 78 |
-| `dfs and similar` | 77 |
 | `two pointers` | 66 |
-| `trees` | 58 |
+| `trees` | 59 |
+| `graphs` | 56 |
 | `combinatorics` | 56 |
-| `graphs` | 54 |
 | `strings` | 44 |
 | `bitmasks` | 41 |
+| `dsu` | 22 |
 | `games` | 22 |
 | `probabilities` | 22 |
-| `dsu` | 21 |
 | `shortest paths` | 16 |
 | `divide and conquer` | 14 |
 | `geometry` | 11 |
@@ -801,7 +803,7 @@
 | 1500 | 74 |
 | 1600 | 61 |
 | 1700 | 58 |
-| 1800 | 39 |
+| 1800 | 40 |
 | 1900 | 51 |
 | 2000 | 14 |
 | 2100 | 15 |
@@ -810,4 +812,4 @@
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 12 |
-| Unrated | 80 |
+| Unrated | 81 |
