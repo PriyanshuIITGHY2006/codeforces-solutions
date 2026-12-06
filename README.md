@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 744
+**Total Problems:** 748
 
-**With Source Code:** 488 / 744
+**With Source Code:** 488 / 748
 
 
 ## Problems
@@ -525,6 +525,7 @@
 | 1787C | [Remove the Bracket](problems/1600/1787C-Remove-the-Bracket) | 1600 | `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/1787/problem/C) |
 | 1795D | [Triangle Coloring](problems/1600/1795D-Triangle-Coloring) | 1600 | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/1795/problem/D) |
 | 1980E | [Permutation of Rows and Columns](problems/1600/1980E-Permutation-of-Rows-and-Columns) | 1600 | `constructive algorithms`, `data structures`, `greedy`, `hashing`, `implementation`, `math`, `matrices`, `sortings` | Yes | [CF](https://codeforces.com/contest/1980/problem/E) |
+| 2028C | [Alice's Adventures in Cutting Cake](problems/1600/2028C-Alices-Adventures-in-Cutting-Cake) | 1600 | `binary search`, `dp`, `greedy`, `two pointers` | - | [CF](https://codeforces.com/contest/2028/problem/C) |
 | 2036E | [Reverse the Rivers](problems/1600/2036E-Reverse-the-Rivers) | 1600 | `binary search`, `constructive algorithms`, `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2036/problem/E) |
 | 2040C | [Ordered Permutations](problems/1600/2040C-Ordered-Permutations) | 1600 | `bitmasks`, `combinatorics`, `constructive algorithms`, `greedy`, `math`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2040/problem/C) |
 | 2043C | [Sums on Segments](problems/1600/2043C-Sums-on-Segments) | 1600 | `binary search`, `brute force`, `data structures`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2043/problem/C) |
@@ -532,6 +533,7 @@
 | 2051E | [Best Price](problems/1600/2051E-Best-Price) | 1600 | `binary search`, `brute force`, `data structures`, `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2051/problem/E) |
 | 2061D | [Kevin and Numbers](problems/1600/2061D-Kevin-and-Numbers) | 1600 | `bitmasks`, `data structures` | Yes | [CF](https://codeforces.com/contest/2061/problem/D) |
 | 2065E | [Skibidus and Rizz](problems/1600/2065E-Skibidus-and-Rizz) | 1600 | `constructive algorithms`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2065/problem/E) |
+| 2074E | [Empty Triangle](problems/1600/2074E-Empty-Triangle) | 1600 | `geometry`, `interactive`, `probabilities` | - | [CF](https://codeforces.com/contest/2074/problem/E) |
 | 2085C | [Serval and The Formula](problems/1600/2085C-Serval-and-The-Formula) | 1600 | `bitmasks`, `constructive algorithms`, `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2085/problem/C) |
 | 2103C | [Median Splits](problems/1600/2103C-Median-Splits) | 1600 | `binary search`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2103/problem/C) |
 | 2128D | [Sum of LDS](problems/1600/2128D-Sum-of-LDS) | 1600 | `brute force`, `combinatorics`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2128/problem/D) |
@@ -584,6 +586,7 @@
 | 1982D | [Beauty of the mountains](problems/1700/1982D-Beauty-of-the-mountains) | 1700 | `brute force`, `data structures`, `implementation`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/1982/problem/D) |
 | 1986E | [Beautiful Array](problems/1700/1986E-Beautiful-Array) | 1700 | `greedy`, `math`, `number theory`, `sortings` | Yes | [CF](https://codeforces.com/contest/1986/problem/E) |
 | 2018C | [Tree Pruning](problems/1700/2018C-Tree-Pruning) | 1700 | `brute force`, `dfs and similar`, `greedy`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/2018/problem/C) |
+| 2027D1 | [The Endspeaker (Easy Version)](problems/1700/2027D1-The-Endspeaker-Easy-Version) | 1700 | `binary search`, `dp`, `graphs`, `greedy`, `implementation`, `two pointers` | - | [CF](https://codeforces.com/contest/2027/problem/D1) |
 | 2029C | [New Rating](problems/1700/2029C-New-Rating) | 1700 | `binary search`, `data structures`, `dp`, `greedy` | Yes | [CF](https://codeforces.com/contest/2029/problem/C) |
 | 2030D | [QED's Favorite Permutation](problems/1700/2030D-QEDs-Favorite-Permutation) | 1700 | `data structures`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2030/problem/D) |
 | 2031D | [Penchick and Desert Rabbit](problems/1700/2031D-Penchick-and-Desert-Rabbit) | 1700 | `binary search`, `data structures`, `dfs and similar`, `dp`, `dsu`, `greedy`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2031/problem/D) |
@@ -591,6 +594,7 @@
 | 2041D | [Drunken Maze](problems/1700/2041D-Drunken-Maze) | 1700 | `brute force`, `dfs and similar`, `graphs`, `shortest paths` | Yes | [CF](https://codeforces.com/contest/2041/problem/D) |
 | 2045A | [Scrambled Scrabble](problems/1700/2045A-Scrambled-Scrabble) | 1700 | `brute force`, `greedy` | Yes | [CF](https://codeforces.com/contest/2045/problem/A) |
 | 2052F | [Fix Flooded Floor](problems/1700/2052F-Fix-Flooded-Floor) | 1700 | `constructive algorithms`, `dp`, `graphs` | Yes | [CF](https://codeforces.com/contest/2052/problem/F) |
+| 2053D | [Refined Product Optimality](problems/1700/2053D-Refined-Product-Optimality) | 1700 | `binary search`, `data structures`, `greedy`, `math`, `schedules`, `sortings` | - | [CF](https://codeforces.com/contest/2053/problem/D) |
 | 2065G | [Skibidus and Capping](problems/1700/2065G-Skibidus-and-Capping) | 1700 | `combinatorics`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2065/problem/G) |
 | 2071C | [Trapmigiano Reggiano](problems/1700/2071C-Trapmigiano-Reggiano) | 1700 | `constructive algorithms`, `data structures`, `dfs and similar`, `dp`, `greedy`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/2071/problem/C) |
 | 2086D | [Even String](problems/1700/2086D-Even-String) | 1700 | `brute force`, `combinatorics`, `dp`, `math`, `strings` | Yes | [CF](https://codeforces.com/contest/2086/problem/D) |
@@ -762,34 +766,34 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 305 |
-| `math` | 254 |
-| `implementation` | 162 |
-| `dp` | 159 |
+| `greedy` | 308 |
+| `math` | 255 |
+| `implementation` | 163 |
+| `dp` | 161 |
 | `brute force` | 134 |
 | `constructive algorithms` | 123 |
-| `binary search` | 105 |
-| `data structures` | 105 |
-| `sortings` | 94 |
+| `binary search` | 108 |
+| `data structures` | 106 |
+| `sortings` | 95 |
 | `dfs and similar` | 82 |
 | `number theory` | 79 |
-| `two pointers` | 66 |
+| `two pointers` | 68 |
+| `graphs` | 60 |
 | `trees` | 60 |
-| `graphs` | 59 |
 | `combinatorics` | 56 |
 | `strings` | 44 |
 | `bitmasks` | 42 |
+| `probabilities` | 23 |
 | `dsu` | 22 |
 | `games` | 22 |
-| `probabilities` | 22 |
 | `shortest paths` | 16 |
 | `divide and conquer` | 14 |
-| `geometry` | 11 |
-| `interactive` | 10 |
+| `geometry` | 12 |
+| `interactive` | 11 |
 | `hashing` | 8 |
 | `ternary search` | 6 |
+| `schedules` | 4 |
 | `matrices` | 4 |
-| `schedules` | 3 |
 | `flows` | 2 |
 | `graph matchings` | 2 |
 | `2-sat` | 1 |
@@ -809,8 +813,8 @@
 | 1300 | 48 |
 | 1400 | 54 |
 | 1500 | 75 |
-| 1600 | 62 |
-| 1700 | 63 |
+| 1600 | 64 |
+| 1700 | 65 |
 | 1800 | 42 |
 | 1900 | 52 |
 | 2000 | 14 |
