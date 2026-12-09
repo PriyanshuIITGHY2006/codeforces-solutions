@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 755
+**Total Problems:** 758
 
-**With Source Code:** 488 / 755
+**With Source Code:** 488 / 758
 
 
 ## Problems
@@ -722,6 +722,7 @@
 | 2233D | [Goods on the Shelf](problems/1900/2233D-Goods-on-the-Shelf) | 1900 | `brute force`, `data structures`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2233/problem/D) |
 | 2259G | [Index Removal](problems/1900/2259G-Index-Removal) | 1900 | `binary search`, `data structures`, `math` | Yes | [CF](https://codeforces.com/contest/2259/problem/G) |
 | 2275G | [Copper Squander](problems/1900/2275G-Copper-Squander) | 1900 | `binary search`, `data structures`, `dsu`, `graphs`, `greedy`, `math`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2275/problem/G) |
+| 2278F | [Modulo and Counting](problems/1900/2278F-Modulo-and-Counting) | 1900 | `dp`, `math`, `number theory` | - | [CF](https://codeforces.com/contest/2278/problem/F) |
 | 2283E | [Partition of a Binary String](problems/1900/2283E-Partition-of-a-Binary-String) | 1900 | `combinatorics`, `dp` | Yes | [CF](https://codeforces.com/contest/2283/problem/E) |
 | 718689D | [Secretary and HSS](problems/1900/718689D-Secretary-and-HSS) | 1900 |  | Yes | [CF](https://codeforces.com/contest/718689/problem/D) |
 | 540C | [Ice Cave](problems/2000/540C-Ice-Cave) | 2000 | `dfs and similar` | Yes | [CF](https://codeforces.com/contest/540/problem/C) |
@@ -749,7 +750,9 @@
 | 1811F | [Is It Flower?](problems/2100/1811F-Is-It-Flower) | 2100 | `dfs and similar`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1811/problem/F) |
 | 2029E | [Common Generator](problems/2100/2029E-Common-Generator) | 2100 | `brute force`, `constructive algorithms`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2029/problem/E) |
 | 2040E | [Control of Randomness](problems/2100/2040E-Control-of-Randomness) | 2100 | `combinatorics`, `dfs and similar`, `dp`, `graphs`, `greedy`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/2040/problem/E) |
+| 2183E | [LCM is Legendary Counting Master](problems/2100/2183E-LCM-is-Legendary-Counting-Master) | 2100 | `dp`, `math`, `number theory` | - | [CF](https://codeforces.com/contest/2183/problem/E) |
 | 2234E | [Vlad, Misha and Two Arrays](problems/2100/2234E-Vlad-Misha-and-Two-Arrays) | 2100 | `brute force`, `combinatorics`, `dfs and similar`, `divide and conquer`, `math` | Yes | [CF](https://codeforces.com/contest/2234/problem/E) |
+| 2238E | [Cake Trial](problems/2100/2238E-Cake-Trial) | 2100 | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2238/problem/E) |
 | 2257E | [Busy Beaver](problems/2100/2257E-Busy-Beaver) | 2100 | `brute force`, `data structures`, `divide and conquer`, `dp`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2257/problem/E) |
 | 737719B | [Party All Night](problems/2100/737719B-Party-All-Night) | 2100 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/B) |
 | 737719D | [The Monk and the Prayer Stones](problems/2100/737719D-The-Monk-and-the-Prayer-Stones) | 2100 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/D) |
@@ -773,9 +776,9 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 309 |
-| `math` | 255 |
-| `dp` | 163 |
+| `greedy` | 310 |
+| `math` | 257 |
+| `dp` | 166 |
 | `implementation` | 163 |
 | `brute force` | 134 |
 | `constructive algorithms` | 123 |
@@ -783,7 +786,7 @@
 | `data structures` | 106 |
 | `sortings` | 96 |
 | `dfs and similar` | 82 |
-| `number theory` | 79 |
+| `number theory` | 81 |
 | `two pointers` | 68 |
 | `graphs` | 60 |
 | `trees` | 60 |
@@ -823,9 +826,9 @@
 | 1600 | 65 |
 | 1700 | 66 |
 | 1800 | 43 |
-| 1900 | 52 |
+| 1900 | 53 |
 | 2000 | 14 |
-| 2100 | 15 |
+| 2100 | 17 |
 | 2200 | 3 |
 | 2300 | 8 |
 | 2400 | 2 |
