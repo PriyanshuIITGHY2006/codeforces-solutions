@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 758
+**Total Problems:** 759
 
-**With Source Code:** 488 / 758
+**With Source Code:** 488 / 759
 
 
 ## Problems
@@ -41,6 +41,7 @@
 | 106728F | [Escape Route](problems/Unrated/106728F-Escape-Route) | ? |  | Yes | [CF](https://codeforces.com/contest/106728/problem/F) |
 | 106728B | [The Secret of Fats](problems/Unrated/106728B-The-Secret-of-Fats) | ? |  | - | [CF](https://codeforces.com/contest/106728/problem/B) |
 | 106728A | [TOPC Crit](problems/Unrated/106728A-TOPC-Crit) | ? |  | - | [CF](https://codeforces.com/contest/106728/problem/A) |
+| 106826G | [Goin' Round](problems/Unrated/106826G-Goin-Round) | ? |  | - | [CF](https://codeforces.com/contest/106826/problem/G) |
 | 590997F | [Permaban](problems/Unrated/590997F-Permaban) | ? |  | Yes | [CF](https://codeforces.com/contest/590997/problem/F) |
 | 631166B | [Stat Expo](problems/Unrated/631166B-Stat-Expo) | ? |  | - | [CF](https://codeforces.com/contest/631166/problem/B) |
 | 631167E | [Our Random Jump](problems/Unrated/631167E-Our-Random-Jump) | ? |  | Yes | [CF](https://codeforces.com/contest/631167/problem/E) |
@@ -834,4 +835,4 @@
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 13 |
-| Unrated | 73 |
+| Unrated | 74 |
