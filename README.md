@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 759
+**Total Problems:** 760
 
-**With Source Code:** 488 / 759
+**With Source Code:** 488 / 760
 
 
 ## Problems
@@ -694,6 +694,7 @@
 | 1777D | [Score of a Tree](problems/1900/1777D-Score-of-a-Tree) | 1900 | `bitmasks`, `combinatorics`, `dfs and similar`, `dp`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/1777/problem/D) |
 | 1791G2 | [Teleporters (Hard Version)](problems/1900/1791G2-Teleporters-Hard-Version) | 1900 | `binary search`, `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/1791/problem/G2) |
 | 1800F | [Dasha and Nightmares](problems/1900/1800F-Dasha-and-Nightmares) | 1900 | `bitmasks`, `hashing`, `meet-in-the-middle`, `strings` | Yes | [CF](https://codeforces.com/contest/1800/problem/F) |
+| 1906E | [Merge Not Sort](problems/1900/1906E-Merge-Not-Sort) | 1900 | `constructive algorithms`, `dp` | - | [CF](https://codeforces.com/contest/1906/problem/E) |
 | 1932F | [Feed Cats](problems/1900/1932F-Feed-Cats) | 1900 | `data structures`, `dp`, `sortings` | Yes | [CF](https://codeforces.com/contest/1932/problem/F) |
 | 1970C3 | [Game on Tree (Hard)](problems/1900/1970C3-Game-on-Tree-Hard) | 1900 | `dfs and similar`, `dp`, `games`, `trees` | Yes | [CF](https://codeforces.com/contest/1970/problem/C3) |
 | 1989D | [Smithing Skill](problems/1900/1989D-Smithing-Skill) | 1900 | `brute force`, `data structures`, `dp`, `greedy`, `math`, `sortings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1989/problem/D) |
@@ -779,10 +780,10 @@
 |-----|-------|
 | `greedy` | 310 |
 | `math` | 257 |
-| `dp` | 166 |
+| `dp` | 167 |
 | `implementation` | 163 |
 | `brute force` | 134 |
-| `constructive algorithms` | 123 |
+| `constructive algorithms` | 124 |
 | `binary search` | 108 |
 | `data structures` | 106 |
 | `sortings` | 96 |
@@ -827,7 +828,7 @@
 | 1600 | 65 |
 | 1700 | 66 |
 | 1800 | 43 |
-| 1900 | 53 |
+| 1900 | 54 |
 | 2000 | 14 |
 | 2100 | 17 |
 | 2200 | 3 |
