@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 760
+**Total Problems:** 765
 
-**With Source Code:** 488 / 760
+**With Source Code:** 488 / 765
 
 
 ## Problems
@@ -19,6 +19,11 @@
 | 2292F | [Pink-Black](problems/Unrated/2292F-Pink-Black) | ? | `constructive algorithms`, `dfs and similar`, `dsu`, `graphs` | - | [CF](https://codeforces.com/contest/2292/problem/F) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 2294A | [Domino String](problems/Unrated/2294A-Domino-String) | ? | `greedy` | - | [CF](https://codeforces.com/contest/2294/problem/A) |
+| 2295E | [Division Path](problems/Unrated/2295E-Division-Path) | ? | `dp`, `graphs` | - | [CF](https://codeforces.com/contest/2295/problem/E) |
+| 2295D | [Big Jumps](problems/Unrated/2295D-Big-Jumps) | ? | `bitmasks`, `constructive algorithms` | - | [CF](https://codeforces.com/contest/2295/problem/D) |
+| 2295C | [Tedious Problem](problems/Unrated/2295C-Tedious-Problem) | ? | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2295/problem/C) |
+| 2295B | [Banana Boxes](problems/Unrated/2295B-Banana-Boxes) | ? | `implementation`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2295/problem/B) |
+| 2295A | [Keys and Lockers](problems/Unrated/2295A-Keys-and-Lockers) | ? | `implementation`, `math` | - | [CF](https://codeforces.com/contest/2295/problem/A) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
 | 105584D | [A Bug That's Not a Pill Bug](problems/Unrated/105584D-A-Bug-Thats-Not-a-Pill-Bug) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/D) |
@@ -778,23 +783,23 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 310 |
-| `math` | 257 |
-| `dp` | 167 |
-| `implementation` | 163 |
+| `greedy` | 311 |
+| `math` | 259 |
+| `dp` | 169 |
+| `implementation` | 165 |
 | `brute force` | 134 |
-| `constructive algorithms` | 124 |
+| `constructive algorithms` | 125 |
 | `binary search` | 108 |
 | `data structures` | 106 |
-| `sortings` | 96 |
+| `sortings` | 97 |
 | `dfs and similar` | 82 |
 | `number theory` | 81 |
 | `two pointers` | 68 |
-| `graphs` | 60 |
+| `graphs` | 61 |
 | `trees` | 60 |
 | `combinatorics` | 56 |
+| `bitmasks` | 44 |
 | `strings` | 44 |
-| `bitmasks` | 43 |
 | `probabilities` | 23 |
 | `dsu` | 22 |
 | `games` | 22 |
@@ -836,4 +841,4 @@
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 13 |
-| Unrated | 74 |
+| Unrated | 79 |
