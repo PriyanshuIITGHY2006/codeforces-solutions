@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 765
+**Total Problems:** 766
 
-**With Source Code:** 488 / 765
+**With Source Code:** 488 / 766
 
 
 ## Problems
@@ -500,6 +500,7 @@
 | 2253C | [Sum of Distinct Values in a Matrix](problems/1500/2253C-Sum-of-Distinct-Values-in-a-Matrix) | 1500 | `greedy`, `sortings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2253/problem/C) |
 | 2254E | [Chronostasis](problems/1500/2254E-Chronostasis) | 1500 | `binary search`, `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2254/problem/E) |
 | 2259E | [Treasure Map Destruction (Constructive Version)](problems/1500/2259E-Treasure-Map-Destruction-Constructive-Version) | 1500 | `2-sat`, `constructive algorithms`, `greedy` | Yes | [CF](https://codeforces.com/contest/2259/problem/E) |
+| 2269D | [What a SauSaGe! It's All Meat](problems/1500/2269D-What-a-SauSaGe-Its-All-Meat) | 1500 | `bitmasks`, `greedy` | - | [CF](https://codeforces.com/contest/2269/problem/D) |
 | 2275E | [Repentance Is Already on the Way](problems/1500/2275E-Repentance-Is-Already-on-the-Way) | 1500 | `dp`, `implementation` | Yes | [CF](https://codeforces.com/contest/2275/problem/E) |
 | 2283D | [Black, Gray and White](problems/1500/2283D-Black-Gray-and-White) | 1500 | `brute force`, `constructive algorithms`, `dfs and similar`, `trees` | Yes | [CF](https://codeforces.com/contest/2283/problem/D) |
 | 737719A | [The Banners of Minas Tirith](problems/1500/737719A-The-Banners-of-Minas-Tirith) | 1500 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/A) |
@@ -783,7 +784,7 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 311 |
+| `greedy` | 312 |
 | `math` | 259 |
 | `dp` | 169 |
 | `implementation` | 165 |
@@ -798,7 +799,7 @@
 | `graphs` | 61 |
 | `trees` | 60 |
 | `combinatorics` | 56 |
-| `bitmasks` | 44 |
+| `bitmasks` | 45 |
 | `strings` | 44 |
 | `probabilities` | 23 |
 | `dsu` | 22 |
@@ -829,7 +830,7 @@
 | 1200 | 64 |
 | 1300 | 48 |
 | 1400 | 54 |
-| 1500 | 76 |
+| 1500 | 77 |
 | 1600 | 65 |
 | 1700 | 66 |
 | 1800 | 43 |
