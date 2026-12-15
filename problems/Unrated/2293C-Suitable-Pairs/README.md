@@ -1,0 +1,13 @@
+# 2293C - Suitable Pairs
+
+**Contest:** [2293](https://codeforces.com/contest/2293)
+
+**Problem:** [C](https://codeforces.com/contest/2293/problem/C)
+
+**Rating:** Unrated
+
+**Tags:** `data structures`, `math`
+
+**Language:** C++23 (GCC 14-64, msys2)
+
+**Submission:** [Link](https://codeforces.com/contest/2293/submission/402144167)
