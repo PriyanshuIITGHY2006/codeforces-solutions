@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 774
+**Total Problems:** 779
 
-**With Source Code:** 488 / 774
+**With Source Code:** 488 / 779
 
 
 ## Problems
@@ -19,8 +19,8 @@
 | 2292F | [Pink-Black](problems/Unrated/2292F-Pink-Black) | ? | `constructive algorithms`, `dfs and similar`, `dsu`, `graphs` | - | [CF](https://codeforces.com/contest/2292/problem/F) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2292/problem/E) |
 | 2293D | [Weight of All Permutations](problems/Unrated/2293D-Weight-of-All-Permutations) | ? | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/2293/problem/D) |
-| 2293C | [Suitable Pairs](problems/Unrated/2293C-Suitable-Pairs) | ? | `data structures`, `math` | - | [CF](https://codeforces.com/contest/2293/problem/C) |
-| 2293B | [Divisibility and XOR](problems/Unrated/2293B-Divisibility-and-XOR) | ? | `bitmasks`, `constructive algorithms` | - | [CF](https://codeforces.com/contest/2293/problem/B) |
+| 2293C | [Suitable Pairs](problems/Unrated/2293C-Suitable-Pairs) | ? | `data structures`, `implementation`, `math`, `two pointers` | - | [CF](https://codeforces.com/contest/2293/problem/C) |
+| 2293B | [Divisibility and XOR](problems/Unrated/2293B-Divisibility-and-XOR) | ? | `bitmasks`, `constructive algorithms`, `math` | - | [CF](https://codeforces.com/contest/2293/problem/B) |
 | 2293A | [Sticky Key](problems/Unrated/2293A-Sticky-Key) | ? | `implementation`, `strings` | - | [CF](https://codeforces.com/contest/2293/problem/A) |
 | 2294A | [Domino String](problems/Unrated/2294A-Domino-String) | ? | `greedy` | - | [CF](https://codeforces.com/contest/2294/problem/A) |
 | 2295E | [Division Path](problems/Unrated/2295E-Division-Path) | ? | `dp`, `graphs` | - | [CF](https://codeforces.com/contest/2295/problem/E) |
@@ -28,6 +28,10 @@
 | 2295C | [Tedious Problem](problems/Unrated/2295C-Tedious-Problem) | ? | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2295/problem/C) |
 | 2295B | [Banana Boxes](problems/Unrated/2295B-Banana-Boxes) | ? | `implementation`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2295/problem/B) |
 | 2295A | [Keys and Lockers](problems/Unrated/2295A-Keys-and-Lockers) | ? | `implementation`, `math` | - | [CF](https://codeforces.com/contest/2295/problem/A) |
+| 2297D1 | [Add and Protect (easy version)](problems/Unrated/2297D1-Add-and-Protect-easy-version) | ? | `math`, `number theory` | - | [CF](https://codeforces.com/contest/2297/problem/D1) |
+| 2297C | [MEX and XOR](problems/Unrated/2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | - | [CF](https://codeforces.com/contest/2297/problem/C) |
+| 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | - | [CF](https://codeforces.com/contest/2297/problem/B) |
+| 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | - | [CF](https://codeforces.com/contest/2297/problem/A) |
 | 100886G | [Maximum Product](problems/Unrated/100886G-Maximum-Product) | ? |  | - | [CF](https://codeforces.com/contest/100886/problem/G) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
@@ -747,6 +751,7 @@
 | 1223D | [Sequence Sorting](problems/2000/1223D-Sequence-Sorting) | 2000 | `dp`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1223/problem/D) |
 | 1294F | [Three Paths on a Tree](problems/2000/1294F-Three-Paths-on-a-Tree) | 2000 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1294/problem/F) |
 | 1536D | [Omkar and Medians](problems/2000/1536D-Omkar-and-Medians) | 2000 | `data structures`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/1536/problem/D) |
+| 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | - | [CF](https://codeforces.com/contest/1770/problem/D) |
 | 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/1862/problem/G) |
 | 2020E | [Expected Power](problems/2000/2020E-Expected-Power) | 2000 | `bitmasks`, `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2020/problem/E) |
 | 2171E | [Anisphia Wynn Palettia and Good Permutations](problems/2000/2171E-Anisphia-Wynn-Palettia-and-Good-Permutations) | 2000 | `constructive algorithms`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2171/problem/E) |
@@ -792,26 +797,26 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 312 |
-| `math` | 262 |
+| `greedy` | 313 |
+| `math` | 266 |
 | `dp` | 170 |
-| `implementation` | 167 |
+| `implementation` | 169 |
 | `brute force` | 134 |
-| `constructive algorithms` | 126 |
-| `data structures` | 108 |
+| `constructive algorithms` | 127 |
+| `data structures` | 109 |
 | `binary search` | 108 |
 | `sortings` | 98 |
-| `dfs and similar` | 82 |
-| `number theory` | 81 |
-| `two pointers` | 68 |
-| `graphs` | 61 |
+| `number theory` | 83 |
+| `dfs and similar` | 83 |
+| `two pointers` | 69 |
+| `graphs` | 62 |
 | `trees` | 60 |
 | `combinatorics` | 59 |
-| `bitmasks` | 46 |
+| `bitmasks` | 47 |
 | `strings` | 45 |
-| `dsu` | 23 |
+| `dsu` | 24 |
+| `games` | 23 |
 | `probabilities` | 23 |
-| `games` | 22 |
 | `shortest paths` | 16 |
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
@@ -820,8 +825,8 @@
 | `ternary search` | 6 |
 | `schedules` | 4 |
 | `matrices` | 4 |
-| `flows` | 2 |
-| `graph matchings` | 2 |
+| `flows` | 3 |
+| `graph matchings` | 3 |
 | `2-sat` | 1 |
 | `meet-in-the-middle` | 1 |
 | `string suffix structures` | 1 |
@@ -843,11 +848,11 @@
 | 1700 | 67 |
 | 1800 | 44 |
 | 1900 | 54 |
-| 2000 | 14 |
+| 2000 | 15 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
 | 2400 | 2 |
 | 2500 | 2 |
 | 900 | 13 |
-| Unrated | 84 |
+| Unrated | 88 |

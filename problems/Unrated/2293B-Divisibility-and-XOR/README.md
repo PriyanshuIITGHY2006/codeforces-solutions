@@ -6,7 +6,7 @@
 
 **Rating:** Unrated
 
-**Tags:** `bitmasks`, `constructive algorithms`
+**Tags:** `bitmasks`, `constructive algorithms`, `math`
 
 **Language:** C++23 (GCC 14-64, msys2)
 
