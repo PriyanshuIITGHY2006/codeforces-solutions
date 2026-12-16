@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 781
+**Total Problems:** 783
 
-**With Source Code:** 533 / 781
+**With Source Code:** 533 / 783
 
 
 ## Problems
@@ -579,6 +579,7 @@
 | 660722E | [Obsessed gardener](problems/1600/660722E-Obsessed-gardener) | 1600 |  | - | [CF](https://codeforces.com/contest/660722/problem/E) |
 | 718689C | [Secretary and Confession](problems/1600/718689C-Secretary-and-Confession) | 1600 |  | Yes | [CF](https://codeforces.com/contest/718689/problem/C) |
 | 739712A | [Rohan's Proof Copy](problems/1600/739712A-Rohans-Proof-Copy) | 1600 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/A) |
+| 741748A | [The Hamster Takes the Stand](problems/1600/741748A-The-Hamster-Takes-the-Stand) | 1600 |  | - | [CF](https://codeforces.com/contest/741748/problem/A) |
 | 176B | [Word Cut](problems/1700/176B-Word-Cut) | 1700 | `dp` | - | [CF](https://codeforces.com/contest/176/problem/B) |
 | 219D | [Choosing Capital for Treeland](problems/1700/219D-Choosing-Capital-for-Treeland) | 1700 | `dfs and similar`, `dp`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/219/problem/D) |
 | 327C | [Magic Five](problems/1700/327C-Magic-Five) | 1700 | `combinatorics`, `math` | Yes | [CF](https://codeforces.com/contest/327/problem/C) |
@@ -761,6 +762,7 @@
 | 2194E | [The Turtle Strikes Back](problems/2000/2194E-The-Turtle-Strikes-Back) | 2000 | `dp`, `graphs`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/2194/problem/E) |
 | 2195F | [Parabola Independence](problems/2000/2195F-Parabola-Independence) | 2000 | `dp`, `graphs`, `greedy`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/2195/problem/F) |
 | 709390C | [Little Elephant and Furik and Rubik](problems/2000/709390C-Little-Elephant-and-Furik-and-Rubik) | 2000 |  | Yes | [CF](https://codeforces.com/contest/709390/problem/C) |
+| 741748C | [The Emergency Spoon Railway](problems/2000/741748C-The-Emergency-Spoon-Railway) | 2000 |  | - | [CF](https://codeforces.com/contest/741748/problem/C) |
 | 414C | [Mashmokh and Reverse Operation](problems/2100/414C-Mashmokh-and-Reverse-Operation) | 2100 | `combinatorics`, `divide and conquer` | Yes | [CF](https://codeforces.com/contest/414/problem/C) |
 | 632D | [Longest Subsequence](problems/2100/632D-Longest-Subsequence) | 2100 | `brute force`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/632/problem/D) |
 | 837D | [Round Subset](problems/2100/837D-Round-Subset) | 2100 | `dp`, `math` | Yes | [CF](https://codeforces.com/contest/837/problem/D) |
@@ -846,11 +848,11 @@
 | 1300 | 48 |
 | 1400 | 54 |
 | 1500 | 77 |
-| 1600 | 65 |
+| 1600 | 66 |
 | 1700 | 67 |
 | 1800 | 44 |
 | 1900 | 54 |
-| 2000 | 17 |
+| 2000 | 18 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
