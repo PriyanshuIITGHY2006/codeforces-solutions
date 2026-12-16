@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 783
+**Total Problems:** 784
 
-**With Source Code:** 533 / 783
+**With Source Code:** 533 / 784
 
 
 ## Problems
@@ -691,6 +691,7 @@
 | 2285D | [Reverse Partition](problems/1800/2285D-Reverse-Partition) | 1800 | `binary search`, `combinatorics`, `data structures`, `math` | Yes | [CF](https://codeforces.com/contest/2285/problem/D) |
 | 639709D | [Add Points](problems/1800/639709D-Add-Points) | 1800 |  | Yes | [CF](https://codeforces.com/contest/639709/problem/D) |
 | 739712D | [Stone Free's Safety Net](problems/1800/739712D-Stone-Frees-Safety-Net) | 1800 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/D) |
+| 741748B | [The Pea Printer](problems/1800/741748B-The-Pea-Printer) | 1800 |  | - | [CF](https://codeforces.com/contest/741748/problem/B) |
 | 20C | [Dijkstra?](problems/1900/20C-Dijkstra) | 1900 | `graphs`, `shortest paths` | Yes | [CF](https://codeforces.com/contest/20/problem/C) |
 | 180D | [Name](problems/1900/180D-Name) | 1900 | `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/180/problem/D) |
 | 190D | [Non-Secret Cypher](problems/1900/190D-Non-Secret-Cypher) | 1900 | `two pointers` | - | [CF](https://codeforces.com/contest/190/problem/D) |
@@ -850,7 +851,7 @@
 | 1500 | 77 |
 | 1600 | 66 |
 | 1700 | 67 |
-| 1800 | 44 |
+| 1800 | 45 |
 | 1900 | 54 |
 | 2000 | 18 |
 | 2100 | 17 |
