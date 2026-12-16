@@ -6,7 +6,7 @@
 
 **Rating:** Unrated
 
-**Tags:** `data structures`, `implementation`, `math`, `two pointers`
+**Tags:** `binary search`, `data structures`, `implementation`, `math`, `two pointers`
 
 **Language:** C++23 (GCC 14-64, msys2)
 

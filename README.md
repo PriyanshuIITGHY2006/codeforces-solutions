@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 779
+**Total Problems:** 781
 
-**With Source Code:** 488 / 779
+**With Source Code:** 533 / 781
 
 
 ## Problems
@@ -16,23 +16,23 @@
 | 2288D | [Satori Komeiji and the Metro](problems/Unrated/2288D-Satori-Komeiji-and-the-Metro) | ? | `binary search`, `greedy` | Yes | [CF](https://codeforces.com/contest/2288/problem/D) |
 | 2288C | [Reimu Hakurei and the Youkai](problems/Unrated/2288C-Reimu-Hakurei-and-the-Youkai) | ? | `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2288/problem/C) |
 | 2289C | [Problem from Ust-Katav](problems/Unrated/2289C-Problem-from-Ust-Katav) | ? | `binary search`, `data structures` | Yes | [CF](https://codeforces.com/contest/2289/problem/C) |
-| 2292F | [Pink-Black](problems/Unrated/2292F-Pink-Black) | ? | `constructive algorithms`, `dfs and similar`, `dsu`, `graphs` | - | [CF](https://codeforces.com/contest/2292/problem/F) |
+| 2292F | [Pink-Black](problems/Unrated/2292F-Pink-Black) | ? | `constructive algorithms`, `dfs and similar`, `dsu`, `graphs` | Yes | [CF](https://codeforces.com/contest/2292/problem/F) |
 | 2292E | [Blush](problems/Unrated/2292E-Blush) | ? | `binary search`, `bitmasks`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2292/problem/E) |
-| 2293D | [Weight of All Permutations](problems/Unrated/2293D-Weight-of-All-Permutations) | ? | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/2293/problem/D) |
-| 2293C | [Suitable Pairs](problems/Unrated/2293C-Suitable-Pairs) | ? | `data structures`, `implementation`, `math`, `two pointers` | - | [CF](https://codeforces.com/contest/2293/problem/C) |
-| 2293B | [Divisibility and XOR](problems/Unrated/2293B-Divisibility-and-XOR) | ? | `bitmasks`, `constructive algorithms`, `math` | - | [CF](https://codeforces.com/contest/2293/problem/B) |
-| 2293A | [Sticky Key](problems/Unrated/2293A-Sticky-Key) | ? | `implementation`, `strings` | - | [CF](https://codeforces.com/contest/2293/problem/A) |
-| 2294A | [Domino String](problems/Unrated/2294A-Domino-String) | ? | `greedy` | - | [CF](https://codeforces.com/contest/2294/problem/A) |
-| 2295E | [Division Path](problems/Unrated/2295E-Division-Path) | ? | `dp`, `graphs` | - | [CF](https://codeforces.com/contest/2295/problem/E) |
-| 2295D | [Big Jumps](problems/Unrated/2295D-Big-Jumps) | ? | `bitmasks`, `constructive algorithms` | - | [CF](https://codeforces.com/contest/2295/problem/D) |
-| 2295C | [Tedious Problem](problems/Unrated/2295C-Tedious-Problem) | ? | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2295/problem/C) |
-| 2295B | [Banana Boxes](problems/Unrated/2295B-Banana-Boxes) | ? | `implementation`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2295/problem/B) |
-| 2295A | [Keys and Lockers](problems/Unrated/2295A-Keys-and-Lockers) | ? | `implementation`, `math` | - | [CF](https://codeforces.com/contest/2295/problem/A) |
-| 2297D1 | [Add and Protect (easy version)](problems/Unrated/2297D1-Add-and-Protect-easy-version) | ? | `math`, `number theory` | - | [CF](https://codeforces.com/contest/2297/problem/D1) |
-| 2297C | [MEX and XOR](problems/Unrated/2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | - | [CF](https://codeforces.com/contest/2297/problem/C) |
-| 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | - | [CF](https://codeforces.com/contest/2297/problem/B) |
-| 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | - | [CF](https://codeforces.com/contest/2297/problem/A) |
-| 100886G | [Maximum Product](problems/Unrated/100886G-Maximum-Product) | ? |  | - | [CF](https://codeforces.com/contest/100886/problem/G) |
+| 2293D | [Weight of All Permutations](problems/Unrated/2293D-Weight-of-All-Permutations) | ? | `combinatorics`, `math` | Yes | [CF](https://codeforces.com/contest/2293/problem/D) |
+| 2293C | [Suitable Pairs](problems/Unrated/2293C-Suitable-Pairs) | ? | `binary search`, `data structures`, `implementation`, `math`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2293/problem/C) |
+| 2293B | [Divisibility and XOR](problems/Unrated/2293B-Divisibility-and-XOR) | ? | `bitmasks`, `constructive algorithms`, `math` | Yes | [CF](https://codeforces.com/contest/2293/problem/B) |
+| 2293A | [Sticky Key](problems/Unrated/2293A-Sticky-Key) | ? | `implementation`, `strings` | Yes | [CF](https://codeforces.com/contest/2293/problem/A) |
+| 2294A | [Domino String](problems/Unrated/2294A-Domino-String) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2294/problem/A) |
+| 2295E | [Division Path](problems/Unrated/2295E-Division-Path) | ? | `dp`, `graphs` | Yes | [CF](https://codeforces.com/contest/2295/problem/E) |
+| 2295D | [Big Jumps](problems/Unrated/2295D-Big-Jumps) | ? | `bitmasks`, `constructive algorithms` | Yes | [CF](https://codeforces.com/contest/2295/problem/D) |
+| 2295C | [Tedious Problem](problems/Unrated/2295C-Tedious-Problem) | ? | `dp`, `greedy` | Yes | [CF](https://codeforces.com/contest/2295/problem/C) |
+| 2295B | [Banana Boxes](problems/Unrated/2295B-Banana-Boxes) | ? | `implementation`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/2295/problem/B) |
+| 2295A | [Keys and Lockers](problems/Unrated/2295A-Keys-and-Lockers) | ? | `implementation`, `math` | Yes | [CF](https://codeforces.com/contest/2295/problem/A) |
+| 2297D1 | [Add and Protect (easy version)](problems/Unrated/2297D1-Add-and-Protect-easy-version) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/D1) |
+| 2297C | [MEX and XOR](problems/Unrated/2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | Yes | [CF](https://codeforces.com/contest/2297/problem/C) |
+| 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/B) |
+| 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2297/problem/A) |
+| 100886G | [Maximum Product](problems/Unrated/100886G-Maximum-Product) | ? |  | Yes | [CF](https://codeforces.com/contest/100886/problem/G) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
 | 105584D | [A Bug That's Not a Pill Bug](problems/Unrated/105584D-A-Bug-Thats-Not-a-Pill-Bug) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/D) |
@@ -201,7 +201,7 @@
 | 2233B | [Different Distances](problems/900/2233B-Different-Distances) | 900 | `constructive algorithms` | Yes | [CF](https://codeforces.com/contest/2233/problem/B) |
 | 2238B | [Crimson Triples](problems/900/2238B-Crimson-Triples) | 900 | `dp`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2238/problem/B) |
 | 639709E | [Mocha and Red and Blue](problems/900/639709E-Mocha-and-Red-and-Blue) | 900 |  | Yes | [CF](https://codeforces.com/contest/639709/problem/E) |
-| 739712C | [The Family Technique](problems/900/739712C-The-Family-Technique) | 900 |  | - | [CF](https://codeforces.com/contest/739712/problem/C) |
+| 739712C | [The Family Technique](problems/900/739712C-The-Family-Technique) | 900 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/C) |
 | 43A | [Football](problems/1000/43A-Football) | 1000 | `strings` | Yes | [CF](https://codeforces.com/contest/43/problem/A) |
 | 58A | [Chat room](problems/1000/58A-Chat-room) | 1000 | `greedy`, `strings` | - | [CF](https://codeforces.com/contest/58/problem/A) |
 | 491A | [Up the hill](problems/1000/491A-Up-the-hill) | 1000 | `constructive algorithms`, `implementation` | - | [CF](https://codeforces.com/contest/491/problem/A) |
@@ -270,7 +270,7 @@
 | 2245B | [Delete and Concatenate](problems/1100/2245B-Delete-and-Concatenate) | 1100 | `greedy` | Yes | [CF](https://codeforces.com/contest/2245/problem/B) |
 | 2252B | [Always Changing](problems/1100/2252B-Always-Changing) | 1100 | `dp`, `greedy`, `math`, `strings` | Yes | [CF](https://codeforces.com/contest/2252/problem/B) |
 | 2253B | [Hypercarp and the Control Panel](problems/1100/2253B-Hypercarp-and-the-Control-Panel) | 1100 | `brute force`, `data structures`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2253/problem/B) |
-| 739712E | [Most Reliable in Morioh](problems/1100/739712E-Most-Reliable-in-Morioh) | 1100 |  | - | [CF](https://codeforces.com/contest/739712/problem/E) |
+| 739712E | [Most Reliable in Morioh](problems/1100/739712E-Most-Reliable-in-Morioh) | 1100 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/E) |
 | 285B | [Find Marble](problems/1200/285B-Find-Marble) | 1200 | `implementation` | Yes | [CF](https://codeforces.com/contest/285/problem/B) |
 | 433B | [Kuriyama Mirai's Stones](problems/1200/433B-Kuriyama-Mirais-Stones) | 1200 | `dp`, `implementation`, `sortings` | - | [CF](https://codeforces.com/contest/433/problem/B) |
 | 514A | [Chewbaсca and Number](problems/1200/514A-Chewbaсca-and-Number) | 1200 | `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/514/problem/A) |
@@ -509,11 +509,11 @@
 | 2253C | [Sum of Distinct Values in a Matrix](problems/1500/2253C-Sum-of-Distinct-Values-in-a-Matrix) | 1500 | `greedy`, `sortings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2253/problem/C) |
 | 2254E | [Chronostasis](problems/1500/2254E-Chronostasis) | 1500 | `binary search`, `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2254/problem/E) |
 | 2259E | [Treasure Map Destruction (Constructive Version)](problems/1500/2259E-Treasure-Map-Destruction-Constructive-Version) | 1500 | `2-sat`, `constructive algorithms`, `greedy` | Yes | [CF](https://codeforces.com/contest/2259/problem/E) |
-| 2269D | [What a SauSaGe! It's All Meat](problems/1500/2269D-What-a-SauSaGe-Its-All-Meat) | 1500 | `bitmasks`, `greedy` | - | [CF](https://codeforces.com/contest/2269/problem/D) |
+| 2269D | [What a SauSaGe! It's All Meat](problems/1500/2269D-What-a-SauSaGe-Its-All-Meat) | 1500 | `bitmasks`, `greedy` | Yes | [CF](https://codeforces.com/contest/2269/problem/D) |
 | 2275E | [Repentance Is Already on the Way](problems/1500/2275E-Repentance-Is-Already-on-the-Way) | 1500 | `dp`, `implementation` | Yes | [CF](https://codeforces.com/contest/2275/problem/E) |
 | 2283D | [Black, Gray and White](problems/1500/2283D-Black-Gray-and-White) | 1500 | `brute force`, `constructive algorithms`, `dfs and similar`, `trees` | Yes | [CF](https://codeforces.com/contest/2283/problem/D) |
 | 737719A | [The Banners of Minas Tirith](problems/1500/737719A-The-Banners-of-Minas-Tirith) | 1500 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/A) |
-| 739712B | [The Emerald Perimeter](problems/1500/739712B-The-Emerald-Perimeter) | 1500 |  | - | [CF](https://codeforces.com/contest/739712/problem/B) |
+| 739712B | [The Emerald Perimeter](problems/1500/739712B-The-Emerald-Perimeter) | 1500 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/B) |
 | 150B | [Quantity of Strings](problems/1600/150B-Quantity-of-Strings) | 1600 | `combinatorics`, `dfs and similar`, `graphs`, `math` | Yes | [CF](https://codeforces.com/contest/150/problem/B) |
 | 165C | [Another Problem on Strings](problems/1600/165C-Another-Problem-on-Strings) | 1600 | `binary search`, `brute force`, `dp`, `math`, `strings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/165/problem/C) |
 | 369C | [Valera and Elections](problems/1600/369C-Valera-and-Elections) | 1600 | `dfs and similar`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/369/problem/C) |
@@ -544,7 +544,7 @@
 | 1787C | [Remove the Bracket](problems/1600/1787C-Remove-the-Bracket) | 1600 | `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/1787/problem/C) |
 | 1795D | [Triangle Coloring](problems/1600/1795D-Triangle-Coloring) | 1600 | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/1795/problem/D) |
 | 1980E | [Permutation of Rows and Columns](problems/1600/1980E-Permutation-of-Rows-and-Columns) | 1600 | `constructive algorithms`, `data structures`, `greedy`, `hashing`, `implementation`, `math`, `matrices`, `sortings` | Yes | [CF](https://codeforces.com/contest/1980/problem/E) |
-| 2028C | [Alice's Adventures in Cutting Cake](problems/1600/2028C-Alices-Adventures-in-Cutting-Cake) | 1600 | `binary search`, `dp`, `greedy`, `two pointers` | - | [CF](https://codeforces.com/contest/2028/problem/C) |
+| 2028C | [Alice's Adventures in Cutting Cake](problems/1600/2028C-Alices-Adventures-in-Cutting-Cake) | 1600 | `binary search`, `dp`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2028/problem/C) |
 | 2036E | [Reverse the Rivers](problems/1600/2036E-Reverse-the-Rivers) | 1600 | `binary search`, `constructive algorithms`, `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2036/problem/E) |
 | 2040C | [Ordered Permutations](problems/1600/2040C-Ordered-Permutations) | 1600 | `bitmasks`, `combinatorics`, `constructive algorithms`, `greedy`, `math`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2040/problem/C) |
 | 2043C | [Sums on Segments](problems/1600/2043C-Sums-on-Segments) | 1600 | `binary search`, `brute force`, `data structures`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2043/problem/C) |
@@ -552,8 +552,8 @@
 | 2051E | [Best Price](problems/1600/2051E-Best-Price) | 1600 | `binary search`, `brute force`, `data structures`, `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2051/problem/E) |
 | 2061D | [Kevin and Numbers](problems/1600/2061D-Kevin-and-Numbers) | 1600 | `bitmasks`, `data structures` | Yes | [CF](https://codeforces.com/contest/2061/problem/D) |
 | 2065E | [Skibidus and Rizz](problems/1600/2065E-Skibidus-and-Rizz) | 1600 | `constructive algorithms`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2065/problem/E) |
-| 2074E | [Empty Triangle](problems/1600/2074E-Empty-Triangle) | 1600 | `geometry`, `interactive`, `probabilities` | - | [CF](https://codeforces.com/contest/2074/problem/E) |
-| 2085C | [Serval and The Formula](problems/1600/2085C-Serval-and-The-Formula) | 1600 | `bitmasks`, `constructive algorithms`, `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2085/problem/C) |
+| 2074E | [Empty Triangle](problems/1600/2074E-Empty-Triangle) | 1600 | `geometry`, `interactive`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2074/problem/E) |
+| 2085C | [Serval and The Formula](problems/1600/2085C-Serval-and-The-Formula) | 1600 | `bitmasks`, `constructive algorithms`, `dp`, `greedy` | Yes | [CF](https://codeforces.com/contest/2085/problem/C) |
 | 2103C | [Median Splits](problems/1600/2103C-Median-Splits) | 1600 | `binary search`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2103/problem/C) |
 | 2128D | [Sum of LDS](problems/1600/2128D-Sum-of-LDS) | 1600 | `brute force`, `combinatorics`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2128/problem/D) |
 | 2130D | [Stay or Mirror](problems/1600/2130D-Stay-or-Mirror) | 1600 | `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2130/problem/D) |
@@ -578,7 +578,7 @@
 | 660580G | [Zero and Recruitment](problems/1600/660580G-Zero-and-Recruitment) | 1600 |  | - | [CF](https://codeforces.com/contest/660580/problem/G) |
 | 660722E | [Obsessed gardener](problems/1600/660722E-Obsessed-gardener) | 1600 |  | - | [CF](https://codeforces.com/contest/660722/problem/E) |
 | 718689C | [Secretary and Confession](problems/1600/718689C-Secretary-and-Confession) | 1600 |  | Yes | [CF](https://codeforces.com/contest/718689/problem/C) |
-| 739712A | [Rohan's Proof Copy](problems/1600/739712A-Rohans-Proof-Copy) | 1600 |  | - | [CF](https://codeforces.com/contest/739712/problem/A) |
+| 739712A | [Rohan's Proof Copy](problems/1600/739712A-Rohans-Proof-Copy) | 1600 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/A) |
 | 176B | [Word Cut](problems/1700/176B-Word-Cut) | 1700 | `dp` | - | [CF](https://codeforces.com/contest/176/problem/B) |
 | 219D | [Choosing Capital for Treeland](problems/1700/219D-Choosing-Capital-for-Treeland) | 1700 | `dfs and similar`, `dp`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/219/problem/D) |
 | 327C | [Magic Five](problems/1700/327C-Magic-Five) | 1700 | `combinatorics`, `math` | Yes | [CF](https://codeforces.com/contest/327/problem/C) |
@@ -606,7 +606,7 @@
 | 1982D | [Beauty of the mountains](problems/1700/1982D-Beauty-of-the-mountains) | 1700 | `brute force`, `data structures`, `implementation`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/1982/problem/D) |
 | 1986E | [Beautiful Array](problems/1700/1986E-Beautiful-Array) | 1700 | `greedy`, `math`, `number theory`, `sortings` | Yes | [CF](https://codeforces.com/contest/1986/problem/E) |
 | 2018C | [Tree Pruning](problems/1700/2018C-Tree-Pruning) | 1700 | `brute force`, `dfs and similar`, `greedy`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/2018/problem/C) |
-| 2027D1 | [The Endspeaker (Easy Version)](problems/1700/2027D1-The-Endspeaker-Easy-Version) | 1700 | `binary search`, `dp`, `graphs`, `greedy`, `implementation`, `two pointers` | - | [CF](https://codeforces.com/contest/2027/problem/D1) |
+| 2027D1 | [The Endspeaker (Easy Version)](problems/1700/2027D1-The-Endspeaker-Easy-Version) | 1700 | `binary search`, `dp`, `graphs`, `greedy`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2027/problem/D1) |
 | 2029C | [New Rating](problems/1700/2029C-New-Rating) | 1700 | `binary search`, `data structures`, `dp`, `greedy` | Yes | [CF](https://codeforces.com/contest/2029/problem/C) |
 | 2030D | [QED's Favorite Permutation](problems/1700/2030D-QEDs-Favorite-Permutation) | 1700 | `data structures`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2030/problem/D) |
 | 2031D | [Penchick and Desert Rabbit](problems/1700/2031D-Penchick-and-Desert-Rabbit) | 1700 | `binary search`, `data structures`, `dfs and similar`, `dp`, `dsu`, `greedy`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2031/problem/D) |
@@ -614,37 +614,37 @@
 | 2041D | [Drunken Maze](problems/1700/2041D-Drunken-Maze) | 1700 | `brute force`, `dfs and similar`, `graphs`, `shortest paths` | Yes | [CF](https://codeforces.com/contest/2041/problem/D) |
 | 2045A | [Scrambled Scrabble](problems/1700/2045A-Scrambled-Scrabble) | 1700 | `brute force`, `greedy` | Yes | [CF](https://codeforces.com/contest/2045/problem/A) |
 | 2052F | [Fix Flooded Floor](problems/1700/2052F-Fix-Flooded-Floor) | 1700 | `constructive algorithms`, `dp`, `graphs` | Yes | [CF](https://codeforces.com/contest/2052/problem/F) |
-| 2053D | [Refined Product Optimality](problems/1700/2053D-Refined-Product-Optimality) | 1700 | `binary search`, `data structures`, `greedy`, `math`, `schedules`, `sortings` | - | [CF](https://codeforces.com/contest/2053/problem/D) |
+| 2053D | [Refined Product Optimality](problems/1700/2053D-Refined-Product-Optimality) | 1700 | `binary search`, `data structures`, `greedy`, `math`, `schedules`, `sortings` | Yes | [CF](https://codeforces.com/contest/2053/problem/D) |
 | 2065G | [Skibidus and Capping](problems/1700/2065G-Skibidus-and-Capping) | 1700 | `combinatorics`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2065/problem/G) |
 | 2071C | [Trapmigiano Reggiano](problems/1700/2071C-Trapmigiano-Reggiano) | 1700 | `constructive algorithms`, `data structures`, `dfs and similar`, `dp`, `greedy`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/2071/problem/C) |
 | 2086D | [Even String](problems/1700/2086D-Even-String) | 1700 | `brute force`, `combinatorics`, `dp`, `math`, `strings` | Yes | [CF](https://codeforces.com/contest/2086/problem/D) |
 | 2089A | [Simple Permutation](problems/1700/2089A-Simple-Permutation) | 1700 | `constructive algorithms`, `number theory` | Yes | [CF](https://codeforces.com/contest/2089/problem/A) |
-| 2096C | [Wonderful City](problems/1700/2096C-Wonderful-City) | 1700 | `dp`, `implementation` | - | [CF](https://codeforces.com/contest/2096/problem/C) |
+| 2096C | [Wonderful City](problems/1700/2096C-Wonderful-City) | 1700 | `dp`, `implementation` | Yes | [CF](https://codeforces.com/contest/2096/problem/C) |
 | 2104E | [Unpleasant Strings](problems/1700/2104E-Unpleasant-Strings) | 1700 | `binary search`, `dp`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2104/problem/E) |
-| 2110D | [Fewer Batteries](problems/1700/2110D-Fewer-Batteries) | 1700 | `binary search`, `dfs and similar`, `dp`, `graphs`, `greedy`, `hashing` | - | [CF](https://codeforces.com/contest/2110/problem/D) |
-| 2118D1 | [Red Light, Green Light (Easy version)](problems/1700/2118D1-Red-Light-Green-Light-Easy-version) | 1700 | `brute force`, `dfs and similar`, `dp`, `graphs`, `implementation`, `number theory` | - | [CF](https://codeforces.com/contest/2118/problem/D1) |
+| 2110D | [Fewer Batteries](problems/1700/2110D-Fewer-Batteries) | 1700 | `binary search`, `dfs and similar`, `dp`, `graphs`, `greedy`, `hashing` | Yes | [CF](https://codeforces.com/contest/2110/problem/D) |
+| 2118D1 | [Red Light, Green Light (Easy version)](problems/1700/2118D1-Red-Light-Green-Light-Easy-version) | 1700 | `brute force`, `dfs and similar`, `dp`, `graphs`, `implementation`, `number theory` | Yes | [CF](https://codeforces.com/contest/2118/problem/D1) |
 | 2122C | [Manhattan Pairs](problems/1700/2122C-Manhattan-Pairs) | 1700 | `constructive algorithms`, `geometry`, `greedy`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2122/problem/C) |
 | 2123F | [Minimize Fixed Points](problems/1700/2123F-Minimize-Fixed-Points) | 1700 | `constructive algorithms`, `number theory` | Yes | [CF](https://codeforces.com/contest/2123/problem/F) |
 | 2132E | [Arithmetics Competition](problems/1700/2132E-Arithmetics-Competition) | 1700 | `binary search`, `data structures`, `greedy`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2132/problem/E) |
 | 2147D | [Game on Array](problems/1700/2147D-Game-on-Array) | 1700 | `games`, `greedy` | Yes | [CF](https://codeforces.com/contest/2147/problem/D) |
-| 2161B | [Make Connected](problems/1700/2161B-Make-Connected) | 1700 | `brute force`, `implementation` | - | [CF](https://codeforces.com/contest/2161/problem/B) |
+| 2161B | [Make Connected](problems/1700/2161B-Make-Connected) | 1700 | `brute force`, `implementation` | Yes | [CF](https://codeforces.com/contest/2161/problem/B) |
 | 2185F | [BattleCows](problems/1700/2185F-BattleCows) | 1700 | `data structures`, `divide and conquer`, `implementation` | - | [CF](https://codeforces.com/contest/2185/problem/F) |
 | 2201A2 | [Lost Civilization (Hard Version)](problems/1700/2201A2-Lost-Civilization-Hard-Version) | 1700 | `data structures`, `dp` | Yes | [CF](https://codeforces.com/contest/2201/problem/A2) |
 | 2202D | [Recollect Numbers](problems/1700/2202D-Recollect-Numbers) | 1700 | `constructive algorithms`, `implementation` | Yes | [CF](https://codeforces.com/contest/2202/problem/D) |
 | 2203D | [Divisibility Game](problems/1700/2203D-Divisibility-Game) | 1700 | `brute force`, `games`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2203/problem/D) |
-| 2206J | [Worldwide Playlist](problems/1700/2206J-Worldwide-Playlist) | 1700 | `math` | - | [CF](https://codeforces.com/contest/2206/problem/J) |
+| 2206J | [Worldwide Playlist](problems/1700/2206J-Worldwide-Playlist) | 1700 | `math` | Yes | [CF](https://codeforces.com/contest/2206/problem/J) |
 | 2215A | [Interval Mod](problems/1700/2215A-Interval-Mod) | 1700 | `constructive algorithms`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2215/problem/A) |
 | 2216C | [Interval Mod](problems/1700/2216C-Interval-Mod) | 1700 | `greedy` | Yes | [CF](https://codeforces.com/contest/2216/problem/C) |
 | 2227F | [It Just Keeps Going Sideways](problems/1700/2227F-It-Just-Keeps-Going-Sideways) | 1700 | `binary search`, `data structures`, `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2227/problem/F) |
 | 2236E | [Friendly Gifts](problems/1700/2236E-Friendly-Gifts) | 1700 | `brute force`, `dp` | Yes | [CF](https://codeforces.com/contest/2236/problem/E) |
 | 2236F1 | [Elections in Saransk (easy version)](problems/1700/2236F1-Elections-in-Saransk-easy-version) | 1700 | `number theory` | Yes | [CF](https://codeforces.com/contest/2236/problem/F1) |
 | 2244F | [Anya Loves Trees!](problems/1700/2244F-Anya-Loves-Trees) | 1700 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/2244/problem/F) |
-| 2249B | [Permutation Cuts](problems/1700/2249B-Permutation-Cuts) | 1700 | `combinatorics`, `implementation`, `math` | - | [CF](https://codeforces.com/contest/2249/problem/B) |
+| 2249B | [Permutation Cuts](problems/1700/2249B-Permutation-Cuts) | 1700 | `combinatorics`, `implementation`, `math` | Yes | [CF](https://codeforces.com/contest/2249/problem/B) |
 | 2252D | [Array Replacement](problems/1700/2252D-Array-Replacement) | 1700 | `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/2252/problem/D) |
 | 2260D | [Signs of Prefix Sums](problems/1700/2260D-Signs-of-Prefix-Sums) | 1700 | `brute force`, `constructive algorithms`, `dfs and similar`, `dp`, `implementation` | Yes | [CF](https://codeforces.com/contest/2260/problem/D) |
 | 2267F1 | [XOR Transformations (Easy Version)](problems/1700/2267F1-XOR-Transformations-Easy-Version) | 1700 | `bitmasks`, `brute force`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2267/problem/F1) |
 | 2271D | [Target Infection](problems/1700/2271D-Target-Infection) | 1700 | `binary search`, `brute force`, `greedy`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2271/problem/D) |
-| 2280D | [Balanced Subsets](problems/1700/2280D-Balanced-Subsets) | 1700 | `dp` | - | [CF](https://codeforces.com/contest/2280/problem/D) |
+| 2280D | [Balanced Subsets](problems/1700/2280D-Balanced-Subsets) | 1700 | `dp` | Yes | [CF](https://codeforces.com/contest/2280/problem/D) |
 | 709390B | [Wet Shark and Flowers](problems/1700/709390B-Wet-Shark-and-Flowers) | 1700 |  | Yes | [CF](https://codeforces.com/contest/709390/problem/B) |
 | 30C | [Shooting Gallery](problems/1800/30C-Shooting-Gallery) | 1800 | `dp`, `probabilities` | Yes | [CF](https://codeforces.com/contest/30/problem/C) |
 | 161D | [Distance in Tree](problems/1800/161D-Distance-in-Tree) | 1800 | `dfs and similar`, `dp`, `trees` | - | [CF](https://codeforces.com/contest/161/problem/D) |
@@ -658,7 +658,7 @@
 | 1675F | [Vlad and Unfinished Business](problems/1800/1675F-Vlad-and-Unfinished-Business) | 1800 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1675/problem/F) |
 | 1709C | [Recover an RBS](problems/1800/1709C-Recover-an-RBS) | 1800 | `constructive algorithms`, `greedy`, `implementation`, `strings` | Yes | [CF](https://codeforces.com/contest/1709/problem/C) |
 | 1729E | [Guess the Cycle Size](problems/1800/1729E-Guess-the-Cycle-Size) | 1800 | `interactive`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1729/problem/E) |
-| 1805D | [A Wide, Wide Graph](problems/1800/1805D-A-Wide-Wide-Graph) | 1800 | `dfs and similar`, `dp`, `graphs`, `greedy`, `trees` | - | [CF](https://codeforces.com/contest/1805/problem/D) |
+| 1805D | [A Wide, Wide Graph](problems/1800/1805D-A-Wide-Wide-Graph) | 1800 | `dfs and similar`, `dp`, `graphs`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1805/problem/D) |
 | 1824B1 | [LuoTianyi and the Floating Islands (Easy Version)](problems/1800/1824B1-LuoTianyi-and-the-Floating-Islands-Easy-Version) | 1800 | `combinatorics`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/1824/problem/B1) |
 | 1922E | [Increasing Subsequences](problems/1800/1922E-Increasing-Subsequences) | 1800 | `bitmasks`, `constructive algorithms`, `divide and conquer`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/1922/problem/E) |
 | 1974E | [Money Buys Happiness](problems/1800/1974E-Money-Buys-Happiness) | 1800 | `dp` | Yes | [CF](https://codeforces.com/contest/1974/problem/E) |
@@ -674,11 +674,11 @@
 | 2120D | [Matrix game](problems/1800/2120D-Matrix-game) | 1800 | `combinatorics`, `math` | Yes | [CF](https://codeforces.com/contest/2120/problem/D) |
 | 2121F | [Yamakasi](problems/1800/2121F-Yamakasi) | 1800 | `binary search`, `brute force`, `data structures`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2121/problem/F) |
 | 2127D | [Root was Built by Love, Broken by Destiny](problems/1800/2127D-Root-was-Built-by-Love-Broken-by-Destiny) | 1800 | `combinatorics`, `dfs and similar`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/2127/problem/D) |
-| 2138C1 | [Maple and Tree Beauty (Easy Version)](problems/1800/2138C1-Maple-and-Tree-Beauty-Easy-Version) | 1800 | `brute force`, `dfs and similar`, `dp`, `graphs`, `trees` | - | [CF](https://codeforces.com/contest/2138/problem/C1) |
+| 2138C1 | [Maple and Tree Beauty (Easy Version)](problems/1800/2138C1-Maple-and-Tree-Beauty-Easy-Version) | 1800 | `brute force`, `dfs and similar`, `dp`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/2138/problem/C1) |
 | 2164D | [Copy String](problems/1800/2164D-Copy-String) | 1800 | `greedy`, `implementation`, `strings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2164/problem/D) |
 | 2172B | [Buses](problems/1800/2172B-Buses) | 1800 | `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/2172/problem/B) |
 | 2179E | [Blackslex and Girls](problems/1800/2179E-Blackslex-and-Girls) | 1800 | `constructive algorithms`, `geometry`, `math` | - | [CF](https://codeforces.com/contest/2179/problem/E) |
-| 2184E | [Exquisite Array](problems/1800/2184E-Exquisite-Array) | 1800 | `combinatorics`, `data structures`, `dsu`, `sortings` | - | [CF](https://codeforces.com/contest/2184/problem/E) |
+| 2184E | [Exquisite Array](problems/1800/2184E-Exquisite-Array) | 1800 | `combinatorics`, `data structures`, `dsu`, `sortings` | Yes | [CF](https://codeforces.com/contest/2184/problem/E) |
 | 2185G | [Mixing MEXes](problems/1800/2185G-Mixing-MEXes) | 1800 | `data structures`, `implementation`, `math` | Yes | [CF](https://codeforces.com/contest/2185/problem/G) |
 | 2192D | [Cost of Tree](problems/1800/2192D-Cost-of-Tree) | 1800 | `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/2192/problem/D) |
 | 2204E | [Sum of Digits (and Again)](problems/1800/2204E-Sum-of-Digits-and-Again) | 1800 | `brute force`, `constructive algorithms`, `math` | Yes | [CF](https://codeforces.com/contest/2204/problem/E) |
@@ -689,7 +689,7 @@
 | 2276E | [Good Substrings](problems/1800/2276E-Good-Substrings) | 1800 | `combinatorics`, `data structures`, `dp`, `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/2276/problem/E) |
 | 2285D | [Reverse Partition](problems/1800/2285D-Reverse-Partition) | 1800 | `binary search`, `combinatorics`, `data structures`, `math` | Yes | [CF](https://codeforces.com/contest/2285/problem/D) |
 | 639709D | [Add Points](problems/1800/639709D-Add-Points) | 1800 |  | Yes | [CF](https://codeforces.com/contest/639709/problem/D) |
-| 739712D | [Stone Free's Safety Net](problems/1800/739712D-Stone-Frees-Safety-Net) | 1800 |  | - | [CF](https://codeforces.com/contest/739712/problem/D) |
+| 739712D | [Stone Free's Safety Net](problems/1800/739712D-Stone-Frees-Safety-Net) | 1800 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/D) |
 | 20C | [Dijkstra?](problems/1900/20C-Dijkstra) | 1900 | `graphs`, `shortest paths` | Yes | [CF](https://codeforces.com/contest/20/problem/C) |
 | 180D | [Name](problems/1900/180D-Name) | 1900 | `greedy`, `strings` | Yes | [CF](https://codeforces.com/contest/180/problem/D) |
 | 190D | [Non-Secret Cypher](problems/1900/190D-Non-Secret-Cypher) | 1900 | `two pointers` | - | [CF](https://codeforces.com/contest/190/problem/D) |
@@ -711,7 +711,7 @@
 | 1777D | [Score of a Tree](problems/1900/1777D-Score-of-a-Tree) | 1900 | `bitmasks`, `combinatorics`, `dfs and similar`, `dp`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/1777/problem/D) |
 | 1791G2 | [Teleporters (Hard Version)](problems/1900/1791G2-Teleporters-Hard-Version) | 1900 | `binary search`, `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/1791/problem/G2) |
 | 1800F | [Dasha and Nightmares](problems/1900/1800F-Dasha-and-Nightmares) | 1900 | `bitmasks`, `hashing`, `meet-in-the-middle`, `strings` | Yes | [CF](https://codeforces.com/contest/1800/problem/F) |
-| 1906E | [Merge Not Sort](problems/1900/1906E-Merge-Not-Sort) | 1900 | `constructive algorithms`, `dp` | - | [CF](https://codeforces.com/contest/1906/problem/E) |
+| 1906E | [Merge Not Sort](problems/1900/1906E-Merge-Not-Sort) | 1900 | `constructive algorithms`, `dp` | Yes | [CF](https://codeforces.com/contest/1906/problem/E) |
 | 1932F | [Feed Cats](problems/1900/1932F-Feed-Cats) | 1900 | `data structures`, `dp`, `sortings` | Yes | [CF](https://codeforces.com/contest/1932/problem/F) |
 | 1970C3 | [Game on Tree (Hard)](problems/1900/1970C3-Game-on-Tree-Hard) | 1900 | `dfs and similar`, `dp`, `games`, `trees` | Yes | [CF](https://codeforces.com/contest/1970/problem/C3) |
 | 1989D | [Smithing Skill](problems/1900/1989D-Smithing-Skill) | 1900 | `brute force`, `data structures`, `dp`, `greedy`, `math`, `sortings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1989/problem/D) |
@@ -741,7 +741,7 @@
 | 2233D | [Goods on the Shelf](problems/1900/2233D-Goods-on-the-Shelf) | 1900 | `brute force`, `data structures`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2233/problem/D) |
 | 2259G | [Index Removal](problems/1900/2259G-Index-Removal) | 1900 | `binary search`, `data structures`, `math` | Yes | [CF](https://codeforces.com/contest/2259/problem/G) |
 | 2275G | [Copper Squander](problems/1900/2275G-Copper-Squander) | 1900 | `binary search`, `data structures`, `dsu`, `graphs`, `greedy`, `math`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2275/problem/G) |
-| 2278F | [Modulo and Counting](problems/1900/2278F-Modulo-and-Counting) | 1900 | `dp`, `math`, `number theory` | - | [CF](https://codeforces.com/contest/2278/problem/F) |
+| 2278F | [Modulo and Counting](problems/1900/2278F-Modulo-and-Counting) | 1900 | `dp`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2278/problem/F) |
 | 2283E | [Partition of a Binary String](problems/1900/2283E-Partition-of-a-Binary-String) | 1900 | `combinatorics`, `dp` | Yes | [CF](https://codeforces.com/contest/2283/problem/E) |
 | 718689D | [Secretary and HSS](problems/1900/718689D-Secretary-and-HSS) | 1900 |  | Yes | [CF](https://codeforces.com/contest/718689/problem/D) |
 | 540C | [Ice Cave](problems/2000/540C-Ice-Cave) | 2000 | `dfs and similar` | Yes | [CF](https://codeforces.com/contest/540/problem/C) |
@@ -751,8 +751,10 @@
 | 1223D | [Sequence Sorting](problems/2000/1223D-Sequence-Sorting) | 2000 | `dp`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1223/problem/D) |
 | 1294F | [Three Paths on a Tree](problems/2000/1294F-Three-Paths-on-a-Tree) | 2000 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1294/problem/F) |
 | 1536D | [Omkar and Medians](problems/2000/1536D-Omkar-and-Medians) | 2000 | `data structures`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/1536/problem/D) |
-| 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | - | [CF](https://codeforces.com/contest/1770/problem/D) |
-| 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/1862/problem/G) |
+| 1763C | [Another Array Problem](problems/2000/1763C-Another-Array-Problem) | 2000 | `brute force`, `constructive algorithms`, `greedy` | - | [CF](https://codeforces.com/contest/1763/problem/C) |
+| 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1770/problem/D) |
+| 1804D | [Accommodation](problems/2000/1804D-Accommodation) | 2000 | `brute force`, `dp`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/1804/problem/D) |
+| 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/1862/problem/G) |
 | 2020E | [Expected Power](problems/2000/2020E-Expected-Power) | 2000 | `bitmasks`, `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2020/problem/E) |
 | 2171E | [Anisphia Wynn Palettia and Good Permutations](problems/2000/2171E-Anisphia-Wynn-Palettia-and-Good-Permutations) | 2000 | `constructive algorithms`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2171/problem/E) |
 | 2171G | [Sakura Adachi and Optimal Sequences](problems/2000/2171G-Sakura-Adachi-and-Optimal-Sequences) | 2000 | `bitmasks`, `combinatorics`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2171/problem/G) |
@@ -770,19 +772,19 @@
 | 1811F | [Is It Flower?](problems/2100/1811F-Is-It-Flower) | 2100 | `dfs and similar`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1811/problem/F) |
 | 2029E | [Common Generator](problems/2100/2029E-Common-Generator) | 2100 | `brute force`, `constructive algorithms`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2029/problem/E) |
 | 2040E | [Control of Randomness](problems/2100/2040E-Control-of-Randomness) | 2100 | `combinatorics`, `dfs and similar`, `dp`, `graphs`, `greedy`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/2040/problem/E) |
-| 2183E | [LCM is Legendary Counting Master](problems/2100/2183E-LCM-is-Legendary-Counting-Master) | 2100 | `dp`, `math`, `number theory` | - | [CF](https://codeforces.com/contest/2183/problem/E) |
+| 2183E | [LCM is Legendary Counting Master](problems/2100/2183E-LCM-is-Legendary-Counting-Master) | 2100 | `dp`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2183/problem/E) |
 | 2234E | [Vlad, Misha and Two Arrays](problems/2100/2234E-Vlad-Misha-and-Two-Arrays) | 2100 | `brute force`, `combinatorics`, `dfs and similar`, `divide and conquer`, `math` | Yes | [CF](https://codeforces.com/contest/2234/problem/E) |
-| 2238E | [Cake Trial](problems/2100/2238E-Cake-Trial) | 2100 | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2238/problem/E) |
+| 2238E | [Cake Trial](problems/2100/2238E-Cake-Trial) | 2100 | `dp`, `greedy` | Yes | [CF](https://codeforces.com/contest/2238/problem/E) |
 | 2257E | [Busy Beaver](problems/2100/2257E-Busy-Beaver) | 2100 | `brute force`, `data structures`, `divide and conquer`, `dp`, `greedy`, `implementation`, `sortings` | Yes | [CF](https://codeforces.com/contest/2257/problem/E) |
 | 737719B | [Party All Night](problems/2100/737719B-Party-All-Night) | 2100 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/B) |
 | 737719D | [The Monk and the Prayer Stones](problems/2100/737719D-The-Monk-and-the-Prayer-Stones) | 2100 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/D) |
-| 628D | [Magic Numbers](problems/2200/628D-Magic-Numbers) | 2200 | `dp` | - | [CF](https://codeforces.com/contest/628/problem/D) |
+| 628D | [Magic Numbers](problems/2200/628D-Magic-Numbers) | 2200 | `dp` | Yes | [CF](https://codeforces.com/contest/628/problem/D) |
 | 1156E | [Special Segments of Permutation](problems/2200/1156E-Special-Segments-of-Permutation) | 2200 | `data structures`, `divide and conquer`, `dsu`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1156/problem/E) |
 | 1156D | [0-1-Tree](problems/2200/1156D-0-1-Tree) | 2200 | `dfs and similar`, `divide and conquer`, `dp`, `dsu`, `trees` | Yes | [CF](https://codeforces.com/contest/1156/problem/D) |
 | 2173E | [Shiro's Mirror Duel](problems/2200/2173E-Shiros-Mirror-Duel) | 2200 | `constructive algorithms`, `greedy`, `interactive`, `probabilities`, `sortings` | - | [CF](https://codeforces.com/contest/2173/problem/E) |
 | 960E | [Alternating Tree](problems/2300/960E-Alternating-Tree) | 2300 | `combinatorics`, `dfs and similar`, `divide and conquer`, `dp`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/960/problem/E) |
 | 1096F | [Inversion Expectation](problems/2300/1096F-Inversion-Expectation) | 2300 | `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1096/problem/F) |
-| 1316E | [Team Building](problems/2300/1316E-Team-Building) | 2300 | `bitmasks`, `dp`, `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/1316/problem/E) |
+| 1316E | [Team Building](problems/2300/1316E-Team-Building) | 2300 | `bitmasks`, `dp`, `greedy`, `sortings` | Yes | [CF](https://codeforces.com/contest/1316/problem/E) |
 | 1929F | [Sasha and the Wedding Binary Search Tree](problems/2300/1929F-Sasha-and-the-Wedding-Binary-Search-Tree) | 2300 | `brute force`, `combinatorics`, `data structures`, `dfs and similar`, `math`, `trees` | Yes | [CF](https://codeforces.com/contest/1929/problem/F) |
 | 1983E | [I Love Balls](problems/2300/1983E-I-Love-Balls) | 2300 | `combinatorics`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1983/problem/E) |
 | 2028E | [Alice's Adventures in the Rabbit Hole](problems/2300/2028E-Alices-Adventures-in-the-Rabbit-Hole) | 2300 | `combinatorics`, `dfs and similar`, `dp`, `games`, `greedy`, `math`, `probabilities`, `trees` | Yes | [CF](https://codeforces.com/contest/2028/problem/E) |
@@ -797,14 +799,14 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 313 |
+| `greedy` | 315 |
 | `math` | 266 |
-| `dp` | 170 |
-| `implementation` | 169 |
-| `brute force` | 134 |
-| `constructive algorithms` | 127 |
+| `dp` | 171 |
+| `implementation` | 170 |
+| `brute force` | 136 |
+| `constructive algorithms` | 128 |
 | `data structures` | 109 |
-| `binary search` | 108 |
+| `binary search` | 109 |
 | `sortings` | 98 |
 | `number theory` | 83 |
 | `dfs and similar` | 83 |
@@ -848,7 +850,7 @@
 | 1700 | 67 |
 | 1800 | 44 |
 | 1900 | 54 |
-| 2000 | 15 |
+| 2000 | 17 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
