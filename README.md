@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 784
+**Total Problems:** 785
 
-**With Source Code:** 533 / 784
+**With Source Code:** 533 / 785
 
 
 ## Problems
@@ -753,6 +753,7 @@
 | 1223D | [Sequence Sorting](problems/2000/1223D-Sequence-Sorting) | 2000 | `dp`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1223/problem/D) |
 | 1294F | [Three Paths on a Tree](problems/2000/1294F-Three-Paths-on-a-Tree) | 2000 | `dfs and similar`, `dp`, `greedy`, `trees` | Yes | [CF](https://codeforces.com/contest/1294/problem/F) |
 | 1536D | [Omkar and Medians](problems/2000/1536D-Omkar-and-Medians) | 2000 | `data structures`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/1536/problem/D) |
+| 1726D | [Edge Split](problems/2000/1726D-Edge-Split) | 2000 | `brute force`, `constructive algorithms`, `dfs and similar`, `dsu`, `graphs`, `probabilities`, `trees` | - | [CF](https://codeforces.com/contest/1726/problem/D) |
 | 1763C | [Another Array Problem](problems/2000/1763C-Another-Array-Problem) | 2000 | `brute force`, `constructive algorithms`, `greedy` | - | [CF](https://codeforces.com/contest/1763/problem/C) |
 | 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1770/problem/D) |
 | 1804D | [Accommodation](problems/2000/1804D-Accommodation) | 2000 | `brute force`, `dp`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/1804/problem/D) |
@@ -806,22 +807,22 @@
 | `math` | 266 |
 | `dp` | 171 |
 | `implementation` | 170 |
-| `brute force` | 136 |
-| `constructive algorithms` | 128 |
+| `brute force` | 137 |
+| `constructive algorithms` | 129 |
 | `data structures` | 109 |
 | `binary search` | 109 |
 | `sortings` | 98 |
+| `dfs and similar` | 84 |
 | `number theory` | 83 |
-| `dfs and similar` | 83 |
 | `two pointers` | 69 |
-| `graphs` | 62 |
-| `trees` | 60 |
+| `graphs` | 63 |
+| `trees` | 61 |
 | `combinatorics` | 59 |
 | `bitmasks` | 47 |
 | `strings` | 45 |
-| `dsu` | 24 |
+| `dsu` | 25 |
+| `probabilities` | 24 |
 | `games` | 23 |
-| `probabilities` | 23 |
 | `shortest paths` | 16 |
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
@@ -853,7 +854,7 @@
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 54 |
-| 2000 | 18 |
+| 2000 | 19 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
