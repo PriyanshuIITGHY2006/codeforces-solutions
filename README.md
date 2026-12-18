@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 786
+**Total Problems:** 788
 
-**With Source Code:** 533 / 786
+**With Source Code:** 533 / 788
 
 
 ## Problems
@@ -574,6 +574,7 @@
 | 2228C2 | [Cirno and Number (Hard Version)](problems/1600/2228C2-Cirno-and-Number-Hard-Version) | 1600 | `binary search`, `dfs and similar`, `dp`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/2228/problem/C2) |
 | 2241E | [Fair and Square](problems/1600/2241E-Fair-and-Square) | 1600 | `combinatorics`, `dp`, `graphs`, `math`, `number theory`, `trees` | Yes | [CF](https://codeforces.com/contest/2241/problem/E) |
 | 2242D | [Two Digit Strings](problems/1600/2242D-Two-Digit-Strings) | 1600 | `dp`, `strings` | Yes | [CF](https://codeforces.com/contest/2242/problem/D) |
+| 2255B | [A Ribbon for Tomorrow](problems/1600/2255B-A-Ribbon-for-Tomorrow) | 1600 | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/2255/problem/B) |
 | 2257D | [Bermuda Rectangle](problems/1600/2257D-Bermuda-Rectangle) | 1600 | `binary search`, `implementation`, `math`, `number theory`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2257/problem/D) |
 | 660580G | [Zero and Recruitment](problems/1600/660580G-Zero-and-Recruitment) | 1600 |  | - | [CF](https://codeforces.com/contest/660580/problem/G) |
 | 660722E | [Obsessed gardener](problems/1600/660722E-Obsessed-gardener) | 1600 |  | - | [CF](https://codeforces.com/contest/660722/problem/E) |
@@ -741,6 +742,7 @@
 | 2228D | [Sanae, Cross and Color](problems/1900/2228D-Sanae-Cross-and-Color) | 1900 | `binary search`, `data structures`, `implementation` | Yes | [CF](https://codeforces.com/contest/2228/problem/D) |
 | 2231D | [Maximum Prefix Sums](problems/1900/2231D-Maximum-Prefix-Sums) | 1900 | `constructive algorithms`, `greedy`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2231/problem/D) |
 | 2233D | [Goods on the Shelf](problems/1900/2233D-Goods-on-the-Shelf) | 1900 | `brute force`, `data structures`, `implementation`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2233/problem/D) |
+| 2246D | [diss_quack and Array Game](problems/1900/2246D-diss_quack-and-Array-Game) | 1900 | `bitmasks`, `brute force`, `games`, `greedy` | - | [CF](https://codeforces.com/contest/2246/problem/D) |
 | 2259G | [Index Removal](problems/1900/2259G-Index-Removal) | 1900 | `binary search`, `data structures`, `math` | Yes | [CF](https://codeforces.com/contest/2259/problem/G) |
 | 2275G | [Copper Squander](problems/1900/2275G-Copper-Squander) | 1900 | `binary search`, `data structures`, `dsu`, `graphs`, `greedy`, `math`, `sortings`, `ternary search` | Yes | [CF](https://codeforces.com/contest/2275/problem/G) |
 | 2278F | [Modulo and Counting](problems/1900/2278F-Modulo-and-Counting) | 1900 | `dp`, `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2278/problem/F) |
@@ -804,11 +806,11 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 315 |
-| `math` | 266 |
+| `greedy` | 316 |
+| `math` | 267 |
 | `dp` | 171 |
 | `implementation` | 170 |
-| `brute force` | 137 |
+| `brute force` | 138 |
 | `constructive algorithms` | 130 |
 | `data structures` | 109 |
 | `binary search` | 109 |
@@ -818,12 +820,12 @@
 | `two pointers` | 69 |
 | `graphs` | 64 |
 | `trees` | 61 |
-| `combinatorics` | 59 |
-| `bitmasks` | 47 |
+| `combinatorics` | 60 |
+| `bitmasks` | 48 |
 | `strings` | 45 |
 | `dsu` | 25 |
+| `games` | 24 |
 | `probabilities` | 24 |
-| `games` | 23 |
 | `shortest paths` | 17 |
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
@@ -851,10 +853,10 @@
 | 1300 | 48 |
 | 1400 | 54 |
 | 1500 | 77 |
-| 1600 | 66 |
+| 1600 | 67 |
 | 1700 | 67 |
 | 1800 | 45 |
-| 1900 | 54 |
+| 1900 | 55 |
 | 2000 | 19 |
 | 2100 | 17 |
 | 2200 | 4 |
