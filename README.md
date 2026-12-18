@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 785
+**Total Problems:** 786
 
-**With Source Code:** 533 / 785
+**With Source Code:** 533 / 786
 
 
 ## Problems
@@ -796,6 +796,7 @@
 | 2159C | [Twin Polynomials](problems/2300/2159C-Twin-Polynomials) | 2300 | `combinatorics`, `graph matchings`, `math` | Yes | [CF](https://codeforces.com/contest/2159/problem/C) |
 | 2176F | [Omega Numbers](problems/2400/2176F-Omega-Numbers) | 2400 | `bitmasks`, `combinatorics`, `dp`, `math`, `number theory` | - | [CF](https://codeforces.com/contest/2176/problem/F) |
 | 2276F | [Permutation Coloring Game](problems/2400/2276F-Permutation-Coloring-Game) | 2400 | `brute force`, `dp`, `dsu`, `games`, `greedy`, `implementation`, `math` | Yes | [CF](https://codeforces.com/contest/2276/problem/F) |
+| 1528D | [It's a bird! No, it's a plane! No, it's AaParsa!](problems/2500/1528D-Its-a-bird-No-its-a-plane-No-its-AaParsa) | 2500 | `constructive algorithms`, `graphs`, `shortest paths` | - | [CF](https://codeforces.com/contest/1528/problem/D) |
 | 1854C | [Expected Destruction](problems/2500/1854C-Expected-Destruction) | 2500 | `combinatorics`, `dp`, `math`, `probabilities` | - | [CF](https://codeforces.com/contest/1854/problem/C) |
 | 1948F | [Rare Coins](problems/2500/1948F-Rare-Coins) | 2500 | `combinatorics`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/1948/problem/F) |
 
@@ -808,14 +809,14 @@
 | `dp` | 171 |
 | `implementation` | 170 |
 | `brute force` | 137 |
-| `constructive algorithms` | 129 |
+| `constructive algorithms` | 130 |
 | `data structures` | 109 |
 | `binary search` | 109 |
 | `sortings` | 98 |
 | `dfs and similar` | 84 |
 | `number theory` | 83 |
 | `two pointers` | 69 |
-| `graphs` | 63 |
+| `graphs` | 64 |
 | `trees` | 61 |
 | `combinatorics` | 59 |
 | `bitmasks` | 47 |
@@ -823,7 +824,7 @@
 | `dsu` | 25 |
 | `probabilities` | 24 |
 | `games` | 23 |
-| `shortest paths` | 16 |
+| `shortest paths` | 17 |
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
 | `interactive` | 11 |
@@ -859,6 +860,6 @@
 | 2200 | 4 |
 | 2300 | 8 |
 | 2400 | 2 |
-| 2500 | 2 |
+| 2500 | 3 |
 | 900 | 13 |
 | Unrated | 88 |
