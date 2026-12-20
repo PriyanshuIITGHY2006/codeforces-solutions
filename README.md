@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 789
+**Total Problems:** 790
 
-**With Source Code:** 533 / 789
+**With Source Code:** 533 / 790
 
 
 ## Problems
@@ -766,6 +766,7 @@
 | 2171G | [Sakura Adachi and Optimal Sequences](problems/2000/2171G-Sakura-Adachi-and-Optimal-Sequences) | 2000 | `bitmasks`, `combinatorics`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2171/problem/G) |
 | 2194E | [The Turtle Strikes Back](problems/2000/2194E-The-Turtle-Strikes-Back) | 2000 | `dp`, `graphs`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/2194/problem/E) |
 | 2195F | [Parabola Independence](problems/2000/2195F-Parabola-Independence) | 2000 | `dp`, `graphs`, `greedy`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/2195/problem/F) |
+| 2227G | [Drowning](problems/2000/2227G-Drowning) | 2000 | `binary search`, `data structures`, `math` | - | [CF](https://codeforces.com/contest/2227/problem/G) |
 | 709390C | [Little Elephant and Furik and Rubik](problems/2000/709390C-Little-Elephant-and-Furik-and-Rubik) | 2000 |  | Yes | [CF](https://codeforces.com/contest/709390/problem/C) |
 | 741748C | [The Emergency Spoon Railway](problems/2000/741748C-The-Emergency-Spoon-Railway) | 2000 |  | - | [CF](https://codeforces.com/contest/741748/problem/C) |
 | 414C | [Mashmokh and Reverse Operation](problems/2100/414C-Mashmokh-and-Reverse-Operation) | 2100 | `combinatorics`, `divide and conquer` | Yes | [CF](https://codeforces.com/contest/414/problem/C) |
@@ -808,13 +809,13 @@
 | Tag | Count |
 |-----|-------|
 | `greedy` | 316 |
-| `math` | 267 |
+| `math` | 268 |
 | `dp` | 172 |
 | `implementation` | 171 |
 | `brute force` | 138 |
 | `constructive algorithms` | 130 |
-| `data structures` | 109 |
-| `binary search` | 109 |
+| `binary search` | 110 |
+| `data structures` | 110 |
 | `sortings` | 98 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
@@ -858,7 +859,7 @@
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 56 |
-| 2000 | 19 |
+| 2000 | 20 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
