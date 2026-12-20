@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 788
+**Total Problems:** 789
 
-**With Source Code:** 533 / 788
+**With Source Code:** 533 / 789
 
 
 ## Problems
@@ -716,6 +716,7 @@
 | 1800F | [Dasha and Nightmares](problems/1900/1800F-Dasha-and-Nightmares) | 1900 | `bitmasks`, `hashing`, `meet-in-the-middle`, `strings` | Yes | [CF](https://codeforces.com/contest/1800/problem/F) |
 | 1906E | [Merge Not Sort](problems/1900/1906E-Merge-Not-Sort) | 1900 | `constructive algorithms`, `dp` | Yes | [CF](https://codeforces.com/contest/1906/problem/E) |
 | 1932F | [Feed Cats](problems/1900/1932F-Feed-Cats) | 1900 | `data structures`, `dp`, `sortings` | Yes | [CF](https://codeforces.com/contest/1932/problem/F) |
+| 1950G | [Shuffling Songs](problems/1900/1950G-Shuffling-Songs) | 1900 | `bitmasks`, `dfs and similar`, `dp`, `graphs`, `hashing`, `implementation`, `strings` | - | [CF](https://codeforces.com/contest/1950/problem/G) |
 | 1970C3 | [Game on Tree (Hard)](problems/1900/1970C3-Game-on-Tree-Hard) | 1900 | `dfs and similar`, `dp`, `games`, `trees` | Yes | [CF](https://codeforces.com/contest/1970/problem/C3) |
 | 1989D | [Smithing Skill](problems/1900/1989D-Smithing-Skill) | 1900 | `brute force`, `data structures`, `dp`, `greedy`, `math`, `sortings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/1989/problem/D) |
 | 1991E | [Coloring Game](problems/1900/1991E-Coloring-Game) | 1900 | `constructive algorithms`, `dfs and similar`, `games`, `graphs`, `greedy`, `interactive` | Yes | [CF](https://codeforces.com/contest/1991/problem/E) |
@@ -808,21 +809,21 @@
 |-----|-------|
 | `greedy` | 316 |
 | `math` | 267 |
-| `dp` | 171 |
-| `implementation` | 170 |
+| `dp` | 172 |
+| `implementation` | 171 |
 | `brute force` | 138 |
 | `constructive algorithms` | 130 |
 | `data structures` | 109 |
 | `binary search` | 109 |
 | `sortings` | 98 |
-| `dfs and similar` | 84 |
+| `dfs and similar` | 85 |
 | `number theory` | 83 |
 | `two pointers` | 69 |
-| `graphs` | 64 |
+| `graphs` | 65 |
 | `trees` | 61 |
 | `combinatorics` | 60 |
-| `bitmasks` | 48 |
-| `strings` | 45 |
+| `bitmasks` | 49 |
+| `strings` | 46 |
 | `dsu` | 25 |
 | `games` | 24 |
 | `probabilities` | 24 |
@@ -830,7 +831,7 @@
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
 | `interactive` | 11 |
-| `hashing` | 8 |
+| `hashing` | 9 |
 | `ternary search` | 6 |
 | `schedules` | 4 |
 | `matrices` | 4 |
@@ -856,7 +857,7 @@
 | 1600 | 67 |
 | 1700 | 67 |
 | 1800 | 45 |
-| 1900 | 55 |
+| 1900 | 56 |
 | 2000 | 19 |
 | 2100 | 17 |
 | 2200 | 4 |
