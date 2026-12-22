@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 790
+**Total Problems:** 793
 
-**With Source Code:** 533 / 790
+**With Source Code:** 533 / 793
 
 
 ## Problems
@@ -107,6 +107,7 @@
 | 1421A | [XORwice](problems/0800/1421A-XORwice) | 800 | `bitmasks`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/1421/problem/A) |
 | 1493A | [Anti-knapsack](problems/0800/1493A-Anti-knapsack) | 800 | `constructive algorithms`, `greedy` | Yes | [CF](https://codeforces.com/contest/1493/problem/A) |
 | 1504A | [ Déjà Vu](problems/0800/1504A-Déjà-Vu) | 800 | `constructive algorithms`, `strings` | Yes | [CF](https://codeforces.com/contest/1504/problem/A) |
+| 1733A | [Consecutive Sum](problems/0800/1733A-Consecutive-Sum) | 800 | `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/1733/problem/A) |
 | 1766A | [Extremely Round](problems/0800/1766A-Extremely-Round) | 800 | `brute force`, `implementation` | - | [CF](https://codeforces.com/contest/1766/problem/A) |
 | 1777A | [Everybody Likes Good Arrays!](problems/0800/1777A-Everybody-Likes-Good-Arrays) | 800 | `greedy`, `math` | - | [CF](https://codeforces.com/contest/1777/problem/A) |
 | 1783A | [Make it Beautiful](problems/0800/1783A-Make-it-Beautiful) | 800 | `constructive algorithms`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/1783/problem/A) |
@@ -345,6 +346,7 @@
 | 1661B | [Getting Zero](problems/1300/1661B-Getting-Zero) | 1300 | `bitmasks`, `brute force`, `dfs and similar`, `dp`, `graphs`, `greedy`, `shortest paths` | Yes | [CF](https://codeforces.com/contest/1661/problem/B) |
 | 1675D | [Vertical Paths](problems/1300/1675D-Vertical-Paths) | 1300 | `graphs`, `implementation`, `trees` | Yes | [CF](https://codeforces.com/contest/1675/problem/D) |
 | 1741D | [Masha and a Beautiful Tree](problems/1300/1741D-Masha-and-a-Beautiful-Tree) | 1300 | `dfs and similar`, `divide and conquer`, `graphs`, `sortings`, `trees` | Yes | [CF](https://codeforces.com/contest/1741/problem/D) |
+| 1810C | [Make It Permutation](problems/1300/1810C-Make-It-Permutation) | 1300 | `brute force`, `greedy`, `sortings` | - | [CF](https://codeforces.com/contest/1810/problem/C) |
 | 1851D | [Prefix Permutation Sums](problems/1300/1851D-Prefix-Permutation-Sums) | 1300 | `implementation`, `math` | - | [CF](https://codeforces.com/contest/1851/problem/D) |
 | 1873F | [Money Trees](problems/1300/1873F-Money-Trees) | 1300 | `binary search`, `greedy`, `math`, `two pointers` | - | [CF](https://codeforces.com/contest/1873/problem/F) |
 | 1881D | [Divide and Equalize](problems/1300/1881D-Divide-and-Equalize) | 1300 | `math`, `number theory` | - | [CF](https://codeforces.com/contest/1881/problem/D) |
@@ -543,6 +545,7 @@
 | 1775C | [Interesting Sequence](problems/1600/1775C-Interesting-Sequence) | 1600 | `bitmasks`, `math` | Yes | [CF](https://codeforces.com/contest/1775/problem/C) |
 | 1787C | [Remove the Bracket](problems/1600/1787C-Remove-the-Bracket) | 1600 | `dp`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/1787/problem/C) |
 | 1795D | [Triangle Coloring](problems/1600/1795D-Triangle-Coloring) | 1600 | `combinatorics`, `math` | - | [CF](https://codeforces.com/contest/1795/problem/D) |
+| 1938H | [Pho Restaurant](problems/1600/1938H-Pho-Restaurant) | 1600 |  | - | [CF](https://codeforces.com/contest/1938/problem/H) |
 | 1980E | [Permutation of Rows and Columns](problems/1600/1980E-Permutation-of-Rows-and-Columns) | 1600 | `constructive algorithms`, `data structures`, `greedy`, `hashing`, `implementation`, `math`, `matrices`, `sortings` | Yes | [CF](https://codeforces.com/contest/1980/problem/E) |
 | 2028C | [Alice's Adventures in Cutting Cake](problems/1600/2028C-Alices-Adventures-in-Cutting-Cake) | 1600 | `binary search`, `dp`, `greedy`, `two pointers` | Yes | [CF](https://codeforces.com/contest/2028/problem/C) |
 | 2036E | [Reverse the Rivers](problems/1600/2036E-Reverse-the-Rivers) | 1600 | `binary search`, `constructive algorithms`, `data structures`, `greedy` | Yes | [CF](https://codeforces.com/contest/2036/problem/E) |
@@ -808,15 +811,15 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 316 |
+| `greedy` | 318 |
 | `math` | 268 |
 | `dp` | 172 |
 | `implementation` | 171 |
-| `brute force` | 138 |
+| `brute force` | 139 |
 | `constructive algorithms` | 130 |
 | `binary search` | 110 |
 | `data structures` | 110 |
-| `sortings` | 98 |
+| `sortings` | 100 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
 | `two pointers` | 69 |
@@ -848,14 +851,14 @@
 
 | Rating | Count |
 |--------|-------|
-| 0800 | 88 |
+| 0800 | 89 |
 | 1000 | 39 |
 | 1100 | 30 |
 | 1200 | 64 |
-| 1300 | 48 |
+| 1300 | 49 |
 | 1400 | 54 |
 | 1500 | 77 |
-| 1600 | 67 |
+| 1600 | 68 |
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 56 |
