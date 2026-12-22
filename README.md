@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 793
+**Total Problems:** 798
 
-**With Source Code:** 533 / 793
+**With Source Code:** 533 / 798
 
 
 ## Problems
@@ -32,6 +32,11 @@
 | 2297C | [MEX and XOR](problems/Unrated/2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | Yes | [CF](https://codeforces.com/contest/2297/problem/C) |
 | 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/B) |
 | 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2297/problem/A) |
+| 2303D2 | [Monkey on Trees (Hard Version)](problems/Unrated/2303D2-Monkey-on-Trees-Hard-Version) | ? | `dp`, `flows`, `graphs`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D2) |
+| 2303D1 | [Monkey on Trees (Easy Version)](problems/Unrated/2303D1-Monkey-on-Trees-Easy-Version) | ? | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D1) |
+| 2303C | [One-Step Shuffle](problems/Unrated/2303C-One-Step-Shuffle) | ? | `dp` | - | [CF](https://codeforces.com/contest/2303/problem/C) |
+| 2303B | [Ooowl](problems/Unrated/2303B-Ooowl) | ? | `dp`, `greedy`, `strings`, `two pointers` | - | [CF](https://codeforces.com/contest/2303/problem/B) |
+| 2303A | [The Last Piece](problems/Unrated/2303A-The-Last-Piece) | ? | `greedy`, `math`, `strings` | - | [CF](https://codeforces.com/contest/2303/problem/A) |
 | 100886G | [Maximum Product](problems/Unrated/100886G-Maximum-Product) | ? |  | Yes | [CF](https://codeforces.com/contest/100886/problem/G) |
 | 102694B | [Dynamic Diameter](problems/Unrated/102694B-Dynamic-Diameter) | ? |  | Yes | [CF](https://codeforces.com/contest/102694/problem/B) |
 | 105584E | [Colorful Residential Area](problems/Unrated/105584E-Colorful-Residential-Area) | ? |  | - | [CF](https://codeforces.com/contest/105584/problem/E) |
@@ -811,9 +816,9 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 318 |
-| `math` | 268 |
-| `dp` | 172 |
+| `greedy` | 322 |
+| `math` | 269 |
+| `dp` | 176 |
 | `implementation` | 171 |
 | `brute force` | 139 |
 | `constructive algorithms` | 130 |
@@ -822,12 +827,12 @@
 | `sortings` | 100 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
-| `two pointers` | 69 |
-| `graphs` | 65 |
+| `two pointers` | 70 |
+| `graphs` | 66 |
 | `trees` | 61 |
 | `combinatorics` | 60 |
 | `bitmasks` | 49 |
-| `strings` | 46 |
+| `strings` | 48 |
 | `dsu` | 25 |
 | `games` | 24 |
 | `probabilities` | 24 |
@@ -837,9 +842,9 @@
 | `interactive` | 11 |
 | `hashing` | 9 |
 | `ternary search` | 6 |
+| `flows` | 4 |
 | `schedules` | 4 |
 | `matrices` | 4 |
-| `flows` | 3 |
 | `graph matchings` | 3 |
 | `2-sat` | 1 |
 | `meet-in-the-middle` | 1 |
@@ -869,4 +874,4 @@
 | 2400 | 2 |
 | 2500 | 3 |
 | 900 | 13 |
-| Unrated | 88 |
+| Unrated | 93 |
