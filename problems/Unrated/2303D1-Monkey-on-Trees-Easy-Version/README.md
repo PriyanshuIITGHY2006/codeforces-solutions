@@ -6,7 +6,7 @@
 
 **Rating:** Unrated
 
-**Tags:** `dp`, `greedy`
+**Tags:** `data structures`, `dp`, `greedy`
 
 **Language:** C++23 (GCC 14-64, msys2)
 

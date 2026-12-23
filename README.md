@@ -33,7 +33,7 @@
 | 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/B) |
 | 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2297/problem/A) |
 | 2303D2 | [Monkey on Trees (Hard Version)](problems/Unrated/2303D2-Monkey-on-Trees-Hard-Version) | ? | `dp`, `flows`, `graphs`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D2) |
-| 2303D1 | [Monkey on Trees (Easy Version)](problems/Unrated/2303D1-Monkey-on-Trees-Easy-Version) | ? | `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D1) |
+| 2303D1 | [Monkey on Trees (Easy Version)](problems/Unrated/2303D1-Monkey-on-Trees-Easy-Version) | ? | `data structures`, `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D1) |
 | 2303C | [One-Step Shuffle](problems/Unrated/2303C-One-Step-Shuffle) | ? | `dp` | - | [CF](https://codeforces.com/contest/2303/problem/C) |
 | 2303B | [Ooowl](problems/Unrated/2303B-Ooowl) | ? | `dp`, `greedy`, `strings`, `two pointers` | - | [CF](https://codeforces.com/contest/2303/problem/B) |
 | 2303A | [The Last Piece](problems/Unrated/2303A-The-Last-Piece) | ? | `greedy`, `math`, `strings` | - | [CF](https://codeforces.com/contest/2303/problem/A) |
@@ -822,8 +822,8 @@
 | `implementation` | 171 |
 | `brute force` | 139 |
 | `constructive algorithms` | 130 |
+| `data structures` | 111 |
 | `binary search` | 110 |
-| `data structures` | 110 |
 | `sortings` | 100 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
