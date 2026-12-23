@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 798
+**Total Problems:** 799
 
-**With Source Code:** 533 / 798
+**With Source Code:** 533 / 799
 
 
 ## Problems
@@ -521,6 +521,7 @@
 | 2283D | [Black, Gray and White](problems/1500/2283D-Black-Gray-and-White) | 1500 | `brute force`, `constructive algorithms`, `dfs and similar`, `trees` | Yes | [CF](https://codeforces.com/contest/2283/problem/D) |
 | 737719A | [The Banners of Minas Tirith](problems/1500/737719A-The-Banners-of-Minas-Tirith) | 1500 |  | Yes | [CF](https://codeforces.com/contest/737719/problem/A) |
 | 739712B | [The Emerald Perimeter](problems/1500/739712B-The-Emerald-Perimeter) | 1500 |  | Yes | [CF](https://codeforces.com/contest/739712/problem/B) |
+| 743496B | [Maximum Peak](problems/1500/743496B-Maximum-Peak) | 1500 |  | - | [CF](https://codeforces.com/contest/743496/problem/B) |
 | 150B | [Quantity of Strings](problems/1600/150B-Quantity-of-Strings) | 1600 | `combinatorics`, `dfs and similar`, `graphs`, `math` | Yes | [CF](https://codeforces.com/contest/150/problem/B) |
 | 165C | [Another Problem on Strings](problems/1600/165C-Another-Problem-on-Strings) | 1600 | `binary search`, `brute force`, `dp`, `math`, `strings`, `two pointers` | Yes | [CF](https://codeforces.com/contest/165/problem/C) |
 | 369C | [Valera and Elections](problems/1600/369C-Valera-and-Elections) | 1600 | `dfs and similar`, `graphs`, `trees` | Yes | [CF](https://codeforces.com/contest/369/problem/C) |
@@ -862,7 +863,7 @@
 | 1200 | 64 |
 | 1300 | 49 |
 | 1400 | 54 |
-| 1500 | 77 |
+| 1500 | 78 |
 | 1600 | 68 |
 | 1700 | 67 |
 | 1800 | 45 |
