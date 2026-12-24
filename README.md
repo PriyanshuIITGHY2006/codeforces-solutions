@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 799
+**Total Problems:** 800
 
-**With Source Code:** 533 / 799
+**With Source Code:** 533 / 800
 
 
 ## Problems
@@ -771,6 +771,7 @@
 | 1804D | [Accommodation](problems/2000/1804D-Accommodation) | 2000 | `brute force`, `dp`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/1804/problem/D) |
 | 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/1862/problem/G) |
 | 2020E | [Expected Power](problems/2000/2020E-Expected-Power) | 2000 | `bitmasks`, `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2020/problem/E) |
+| 2158D | [Palindrome Flipping](problems/2000/2158D-Palindrome-Flipping) | 2000 | `brute force`, `constructive algorithms`, `graphs`, `implementation`, `shortest paths`, `strings` | - | [CF](https://codeforces.com/contest/2158/problem/D) |
 | 2171E | [Anisphia Wynn Palettia and Good Permutations](problems/2000/2171E-Anisphia-Wynn-Palettia-and-Good-Permutations) | 2000 | `constructive algorithms`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2171/problem/E) |
 | 2171G | [Sakura Adachi and Optimal Sequences](problems/2000/2171G-Sakura-Adachi-and-Optimal-Sequences) | 2000 | `bitmasks`, `combinatorics`, `greedy`, `math` | Yes | [CF](https://codeforces.com/contest/2171/problem/G) |
 | 2194E | [The Turtle Strikes Back](problems/2000/2194E-The-Turtle-Strikes-Back) | 2000 | `dp`, `graphs`, `greedy`, `implementation` | Yes | [CF](https://codeforces.com/contest/2194/problem/E) |
@@ -820,24 +821,24 @@
 | `greedy` | 322 |
 | `math` | 269 |
 | `dp` | 176 |
-| `implementation` | 171 |
-| `brute force` | 139 |
-| `constructive algorithms` | 130 |
+| `implementation` | 172 |
+| `brute force` | 140 |
+| `constructive algorithms` | 131 |
 | `data structures` | 111 |
 | `binary search` | 110 |
 | `sortings` | 100 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
 | `two pointers` | 70 |
-| `graphs` | 66 |
+| `graphs` | 67 |
 | `trees` | 61 |
 | `combinatorics` | 60 |
+| `strings` | 49 |
 | `bitmasks` | 49 |
-| `strings` | 48 |
 | `dsu` | 25 |
 | `games` | 24 |
 | `probabilities` | 24 |
-| `shortest paths` | 17 |
+| `shortest paths` | 18 |
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
 | `interactive` | 11 |
@@ -868,7 +869,7 @@
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 56 |
-| 2000 | 20 |
+| 2000 | 21 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
