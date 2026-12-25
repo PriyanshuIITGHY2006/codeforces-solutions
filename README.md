@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 800
+**Total Problems:** 803
 
-**With Source Code:** 533 / 800
+**With Source Code:** 533 / 803
 
 
 ## Problems
@@ -770,6 +770,9 @@
 | 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1770/problem/D) |
 | 1804D | [Accommodation](problems/2000/1804D-Accommodation) | 2000 | `brute force`, `dp`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/1804/problem/D) |
 | 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/1862/problem/G) |
+| 1936B | [Pinball](problems/2000/1936B-Pinball) | 2000 | `binary search`, `data structures`, `implementation`, `math`, `two pointers` | - | [CF](https://codeforces.com/contest/1936/problem/B) |
+| 1943B | [Non-Palindromic Substring](problems/2000/1943B-Non-Palindromic-Substring) | 2000 | `hashing`, `implementation`, `math`, `strings` | - | [CF](https://codeforces.com/contest/1943/problem/B) |
+| 1951D | [Buying Jewels](problems/2000/1951D-Buying-Jewels) | 2000 | `constructive algorithms`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/1951/problem/D) |
 | 2020E | [Expected Power](problems/2000/2020E-Expected-Power) | 2000 | `bitmasks`, `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2020/problem/E) |
 | 2158D | [Palindrome Flipping](problems/2000/2158D-Palindrome-Flipping) | 2000 | `brute force`, `constructive algorithms`, `graphs`, `implementation`, `shortest paths`, `strings` | - | [CF](https://codeforces.com/contest/2158/problem/D) |
 | 2171E | [Anisphia Wynn Palettia and Good Permutations](problems/2000/2171E-Anisphia-Wynn-Palettia-and-Good-Permutations) | 2000 | `constructive algorithms`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2171/problem/E) |
@@ -818,22 +821,22 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 322 |
-| `math` | 269 |
+| `greedy` | 323 |
+| `math` | 272 |
 | `dp` | 176 |
-| `implementation` | 172 |
+| `implementation` | 174 |
 | `brute force` | 140 |
-| `constructive algorithms` | 131 |
-| `data structures` | 111 |
-| `binary search` | 110 |
+| `constructive algorithms` | 132 |
+| `data structures` | 112 |
+| `binary search` | 111 |
 | `sortings` | 100 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
-| `two pointers` | 70 |
+| `two pointers` | 71 |
 | `graphs` | 67 |
 | `trees` | 61 |
 | `combinatorics` | 60 |
-| `strings` | 49 |
+| `strings` | 50 |
 | `bitmasks` | 49 |
 | `dsu` | 25 |
 | `games` | 24 |
@@ -842,7 +845,7 @@
 | `divide and conquer` | 14 |
 | `geometry` | 12 |
 | `interactive` | 11 |
-| `hashing` | 9 |
+| `hashing` | 10 |
 | `ternary search` | 6 |
 | `flows` | 4 |
 | `schedules` | 4 |
@@ -869,7 +872,7 @@
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 56 |
-| 2000 | 21 |
+| 2000 | 24 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
