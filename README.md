@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 803
+**Total Problems:** 807
 
-**With Source Code:** 533 / 803
+**With Source Code:** 533 / 807
 
 
 ## Problems
@@ -32,6 +32,10 @@
 | 2297C | [MEX and XOR](problems/Unrated/2297C-MEX-and-XOR) | ? | `bitmasks`, `math` | Yes | [CF](https://codeforces.com/contest/2297/problem/C) |
 | 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/B) |
 | 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2297/problem/A) |
+| 2300D | [As for Me, I Like Myself Very Much](problems/Unrated/2300D-As-for-Me-I-Like-Myself-Very-Much) | ? | `combinatorics`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2300/problem/D) |
+| 2300C | [Between Neighbors](problems/Unrated/2300C-Between-Neighbors) | ? | `binary search`, `data structures`, `implementation` | - | [CF](https://codeforces.com/contest/2300/problem/C) |
+| 2300B | [Fish Love Bottle](problems/Unrated/2300B-Fish-Love-Bottle) | ? | `games`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/2300/problem/B) |
+| 2300A | [Blue Candies Only](problems/Unrated/2300A-Blue-Candies-Only) | ? | `brute force`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/2300/problem/A) |
 | 2303D2 | [Monkey on Trees (Hard Version)](problems/Unrated/2303D2-Monkey-on-Trees-Hard-Version) | ? | `dp`, `flows`, `graphs`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D2) |
 | 2303D1 | [Monkey on Trees (Easy Version)](problems/Unrated/2303D1-Monkey-on-Trees-Easy-Version) | ? | `data structures`, `dp`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D1) |
 | 2303C | [One-Step Shuffle](problems/Unrated/2303C-One-Step-Shuffle) | ? | `dp` | - | [CF](https://codeforces.com/contest/2303/problem/C) |
@@ -821,25 +825,25 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 323 |
-| `math` | 272 |
+| `greedy` | 325 |
+| `math` | 274 |
+| `implementation` | 176 |
 | `dp` | 176 |
-| `implementation` | 174 |
-| `brute force` | 140 |
+| `brute force` | 141 |
 | `constructive algorithms` | 132 |
-| `data structures` | 112 |
-| `binary search` | 111 |
-| `sortings` | 100 |
+| `data structures` | 113 |
+| `binary search` | 112 |
+| `sortings` | 101 |
 | `dfs and similar` | 85 |
 | `number theory` | 83 |
 | `two pointers` | 71 |
 | `graphs` | 67 |
+| `combinatorics` | 61 |
 | `trees` | 61 |
-| `combinatorics` | 60 |
 | `strings` | 50 |
 | `bitmasks` | 49 |
+| `games` | 25 |
 | `dsu` | 25 |
-| `games` | 24 |
 | `probabilities` | 24 |
 | `shortest paths` | 18 |
 | `divide and conquer` | 14 |
@@ -879,4 +883,4 @@
 | 2400 | 2 |
 | 2500 | 3 |
 | 900 | 13 |
-| Unrated | 93 |
+| Unrated | 97 |
