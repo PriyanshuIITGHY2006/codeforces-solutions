@@ -6,7 +6,7 @@
 
 **Rating:** Unrated
 
-**Tags:** `binary search`, `data structures`, `implementation`
+**Tags:** `binary search`, `data structures`, `divide and conquer`, `implementation`
 
 **Language:** C++23 (GCC 14-64, msys2)
 

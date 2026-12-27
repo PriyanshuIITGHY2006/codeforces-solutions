@@ -33,7 +33,7 @@
 | 2297B | [Cut by GCD](problems/Unrated/2297B-Cut-by-GCD) | ? | `math`, `number theory` | Yes | [CF](https://codeforces.com/contest/2297/problem/B) |
 | 2297A | [Insert a Number](problems/Unrated/2297A-Insert-a-Number) | ? | `greedy` | Yes | [CF](https://codeforces.com/contest/2297/problem/A) |
 | 2300D | [As for Me, I Like Myself Very Much](problems/Unrated/2300D-As-for-Me-I-Like-Myself-Very-Much) | ? | `combinatorics`, `math`, `sortings` | - | [CF](https://codeforces.com/contest/2300/problem/D) |
-| 2300C | [Between Neighbors](problems/Unrated/2300C-Between-Neighbors) | ? | `binary search`, `data structures`, `implementation` | - | [CF](https://codeforces.com/contest/2300/problem/C) |
+| 2300C | [Between Neighbors](problems/Unrated/2300C-Between-Neighbors) | ? | `binary search`, `data structures`, `divide and conquer`, `implementation` | - | [CF](https://codeforces.com/contest/2300/problem/C) |
 | 2300B | [Fish Love Bottle](problems/Unrated/2300B-Fish-Love-Bottle) | ? | `games`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/2300/problem/B) |
 | 2300A | [Blue Candies Only](problems/Unrated/2300A-Blue-Candies-Only) | ? | `brute force`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/2300/problem/A) |
 | 2303D2 | [Monkey on Trees (Hard Version)](problems/Unrated/2303D2-Monkey-on-Trees-Hard-Version) | ? | `dp`, `flows`, `graphs`, `greedy` | - | [CF](https://codeforces.com/contest/2303/problem/D2) |
@@ -846,7 +846,7 @@
 | `dsu` | 25 |
 | `probabilities` | 24 |
 | `shortest paths` | 18 |
-| `divide and conquer` | 14 |
+| `divide and conquer` | 15 |
 | `geometry` | 12 |
 | `interactive` | 11 |
 | `hashing` | 10 |
