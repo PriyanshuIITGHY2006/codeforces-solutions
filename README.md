@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 807
+**Total Problems:** 808
 
-**With Source Code:** 533 / 807
+**With Source Code:** 533 / 808
 
 
 ## Problems
@@ -774,6 +774,7 @@
 | 1770D | [Koxia and Game](problems/2000/1770D-Koxia-and-Game) | 2000 | `constructive algorithms`, `data structures`, `dfs and similar`, `dsu`, `flows`, `games`, `graph matchings`, `graphs`, `implementation` | Yes | [CF](https://codeforces.com/contest/1770/problem/D) |
 | 1804D | [Accommodation](problems/2000/1804D-Accommodation) | 2000 | `brute force`, `dp`, `greedy`, `implementation` | - | [CF](https://codeforces.com/contest/1804/problem/D) |
 | 1862G | [The Great Equalizer](problems/2000/1862G-The-Great-Equalizer) | 2000 | `binary search`, `data structures`, `math`, `sortings` | Yes | [CF](https://codeforces.com/contest/1862/problem/G) |
+| 1891F | [A Growing Tree](problems/2000/1891F-A-Growing-Tree) | 2000 | `data structures`, `dfs and similar`, `trees` | - | [CF](https://codeforces.com/contest/1891/problem/F) |
 | 1936B | [Pinball](problems/2000/1936B-Pinball) | 2000 | `binary search`, `data structures`, `implementation`, `math`, `two pointers` | - | [CF](https://codeforces.com/contest/1936/problem/B) |
 | 1943B | [Non-Palindromic Substring](problems/2000/1943B-Non-Palindromic-Substring) | 2000 | `hashing`, `implementation`, `math`, `strings` | - | [CF](https://codeforces.com/contest/1943/problem/B) |
 | 1951D | [Buying Jewels](problems/2000/1951D-Buying-Jewels) | 2000 | `constructive algorithms`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/1951/problem/D) |
@@ -831,15 +832,15 @@
 | `dp` | 176 |
 | `brute force` | 141 |
 | `constructive algorithms` | 132 |
-| `data structures` | 113 |
+| `data structures` | 114 |
 | `binary search` | 112 |
 | `sortings` | 101 |
-| `dfs and similar` | 85 |
+| `dfs and similar` | 86 |
 | `number theory` | 83 |
 | `two pointers` | 71 |
 | `graphs` | 67 |
+| `trees` | 62 |
 | `combinatorics` | 61 |
-| `trees` | 61 |
 | `strings` | 50 |
 | `bitmasks` | 49 |
 | `games` | 25 |
@@ -876,7 +877,7 @@
 | 1700 | 67 |
 | 1800 | 45 |
 | 1900 | 56 |
-| 2000 | 24 |
+| 2000 | 25 |
 | 2100 | 17 |
 | 2200 | 4 |
 | 2300 | 8 |
