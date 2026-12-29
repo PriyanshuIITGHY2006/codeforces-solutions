@@ -4,9 +4,9 @@
 
 **Language:** C++
 
-**Total Problems:** 812
+**Total Problems:** 813
 
-**With Source Code:** 533 / 812
+**With Source Code:** 533 / 813
 
 
 ## Problems
@@ -781,6 +781,7 @@
 | 1943B | [Non-Palindromic Substring](problems/2000/1943B-Non-Palindromic-Substring) | 2000 | `hashing`, `implementation`, `math`, `strings` | - | [CF](https://codeforces.com/contest/1943/problem/B) |
 | 1951D | [Buying Jewels](problems/2000/1951D-Buying-Jewels) | 2000 | `constructive algorithms`, `greedy`, `math` | - | [CF](https://codeforces.com/contest/1951/problem/D) |
 | 2020E | [Expected Power](problems/2000/2020E-Expected-Power) | 2000 | `bitmasks`, `dp`, `math`, `probabilities` | Yes | [CF](https://codeforces.com/contest/2020/problem/E) |
+| 2063D | [Game With Triangles](problems/2000/2063D-Game-With-Triangles) | 2000 | `binary search`, `brute force`, `data structures`, `geometry`, `greedy`, `implementation`, `math`, `ternary search`, `two pointers` | - | [CF](https://codeforces.com/contest/2063/problem/D) |
 | 2075D | [Equalization](problems/2000/2075D-Equalization) | 2000 | `bitmasks`, `brute force`, `dp`, `graphs`, `math` | - | [CF](https://codeforces.com/contest/2075/problem/D) |
 | 2158D | [Palindrome Flipping](problems/2000/2158D-Palindrome-Flipping) | 2000 | `brute force`, `constructive algorithms`, `graphs`, `implementation`, `shortest paths`, `strings` | - | [CF](https://codeforces.com/contest/2158/problem/D) |
 | 2171E | [Anisphia Wynn Palettia and Good Permutations](problems/2000/2171E-Anisphia-Wynn-Palettia-and-Good-Permutations) | 2000 | `constructive algorithms`, `greedy`, `number theory` | Yes | [CF](https://codeforces.com/contest/2171/problem/E) |
@@ -830,18 +831,18 @@
 
 | Tag | Count |
 |-----|-------|
-| `greedy` | 327 |
-| `math` | 276 |
-| `implementation` | 178 |
+| `greedy` | 328 |
+| `math` | 277 |
+| `implementation` | 179 |
 | `dp` | 177 |
-| `brute force` | 144 |
+| `brute force` | 145 |
 | `constructive algorithms` | 133 |
-| `data structures` | 115 |
-| `binary search` | 113 |
+| `data structures` | 116 |
+| `binary search` | 114 |
 | `sortings` | 101 |
 | `dfs and similar` | 87 |
 | `number theory` | 84 |
-| `two pointers` | 71 |
+| `two pointers` | 72 |
 | `graphs` | 68 |
 | `trees` | 63 |
 | `combinatorics` | 62 |
@@ -852,10 +853,10 @@
 | `probabilities` | 24 |
 | `shortest paths` | 18 |
 | `divide and conquer` | 15 |
-| `geometry` | 12 |
+| `geometry` | 13 |
 | `interactive` | 11 |
 | `hashing` | 10 |
-| `ternary search` | 6 |
+| `ternary search` | 7 |
 | `flows` | 4 |
 | `schedules` | 4 |
 | `matrices` | 4 |
@@ -881,7 +882,7 @@
 | 1700 | 69 |
 | 1800 | 45 |
 | 1900 | 59 |
-| 2000 | 26 |
+| 2000 | 27 |
 | 2100 | 18 |
 | 2200 | 4 |
 | 2300 | 8 |
